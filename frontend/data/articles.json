@@ -1,6 +1,16 @@
 {
   "articles": [
     {
+      "id": 14494,
+      "title": "Delimitation Vote: Rahul Gandhi Urges MPs To Show Courage As Numbers Game Intensifies | News18",
+      "summary": "• The battle over the Delimitation Bill is entering a crucial phase as Parliament prepares for the vote.\n• CNN-News18 examines the numbers, the political calculations of key parties and the possibility of abstentions that could influence whether the government secures the special majority.Rahul Gandhi has made a direct appeal to MPs to show courage and vote against the proposal.\n• The Congress and several Opposition parties have argued that linking women's reservation to the proposed expansion of the Lok Sabha raises serious concerns.",
+      "category": "Polity & Governance",
+      "source": "News18 - India",
+      "url": "https://www.news18.com/videos/breakingnews/delimitation-vote-rahul-gandhi-urges-mps-to-show-courage-as-numbers-game-intensifies-news18-10447584.html",
+      "relevance_score": 0.95,
+      "published_date": "2026-12-01"
+    },
+    {
       "id": 14486,
       "title": "Special Parliament session on delimitation: Opposition reaches out to individual MPs, Lok Sabha set to vote on Bills today",
       "summary": "• Lok Sabha will vote on bills related to delimitation of parliamentary constituencies.\n• Parliament will also vote on a bill relating to the amendment of the Indian Penal Code and the Indian Railways Act, among other things.\n• The session is expected to last up to two days, with a possible extension of up to three days.",
@@ -31,6 +41,16 @@
       "published_date": "2026-12-01"
     },
     {
+      "id": 14492,
+      "title": "Tamil Nadu, Maharashtra, Karnataka account for 46% of 10,382 vacant PG medical seats",
+      "summary": "• Tamil Nadu has the highest number of medical seats in the country.\n• Maharashtra and Karnataka have the lowest number of seats in state.\n• The state has the second highest number in India, after Karnataka.",
+      "category": "State News",
+      "source": "Times of India - India",
+      "url": "https://timesofindia.indiatimes.com/india/tamil-nadu-maharashtra-karnataka-account-for-46-of-10382-vacant-pg-medical-seats/articleshow/136315252.cms",
+      "relevance_score": 0.91,
+      "published_date": "2026-12-01"
+    },
+    {
       "id": 14487,
       "title": "Govt vows delimitation will be fair, Opposition questions intent on day 1 of Parliament special sitting",
       "summary": "• Opposition questions intent on day1 of Parliamentspecial sitting.\n• Government vows delegation will be fair, opposition questions intent.\n• Prime Minister Narendra Modi calls for special sitting of Parliament to discuss delimitation of India's borders.",
@@ -48,6 +68,16 @@
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss",
       "relevance_score": 0.8776,
+      "published_date": "2026-12-01"
+    },
+    {
+      "id": 14493,
+      "title": "Secretary-General of ASEAN Pays a Courtesy Call on the Prime Minister of the Republic of Singapore",
+      "summary": "• Singapore is a member of the Association of Southeast Asian Nations (ASEAN) ASEan is a group of seven countries in the Asia-Pacific region.\n• It includes Brunei, Malaysia, Indonesia, Myanmar, Thailand, Vietnam, Laos, Myanmar and Brunei.\n• Singapore's Prime Minister is the leader of the island nation.",
+      "category": "International Relations",
+      "source": "ASEAN Secretariat",
+      "url": "https://asean.org/secretary-general-of-asean-pays-a-courtesy-call-on-the-prime-minister-of-the-republic-of-singapore/",
+      "relevance_score": 0.814,
       "published_date": "2026-12-01"
     },
     {
@@ -19969,38 +19999,8 @@
       "url": "https://www.bbc.co.uk/news/articles/cv62kpj70585o?at_medium=RSS&at_campaign=rss",
       "relevance_score": 0.8759,
       "published_date": "2026-09-30"
-    },
-    {
-      "id": 11529,
-      "title": "Iran receives U.S. feedback on seven-day trust-building plan",
-      "summary": "• Security Council to discuss Iran's nuclear program on Friday.\n• Iran has been accused of enriching uranium at a cost of $1 billion a year.\n• Iran denies the accusation, saying it has been cooperating with the United States on a range of issues.\n• The United States has accused Iran of supporting terrorism in the past.",
-      "category": "International Relations",
-      "source": "The Hindu - International",
-      "url": "https://www.thehindu.com/news/international/iran-receives-us-feedback-on-seven-day-trust-building-plan/article71527525.ece",
-      "relevance_score": 0.8715,
-      "published_date": "2026-09-30"
-    },
-    {
-      "id": 11564,
-      "title": "Former Director-Life Sciences of Telangana Shakthi Nagappan named CMD of biomanufacturing firm PreferCo",
-      "summary": "• Former Director- life Sciences ofTelangana named C MD of Prefer co.\n• Former director-life Sciences of telangana was at the helm of the country's health care system.\n• He was also at the forefront of the creation of the National Institutes of Health in Hyderabad.",
-      "category": "Science & Technology",
-      "source": "The Hindu - National",
-      "url": "https://www.thehindu.com/news/cities/Hyderabad/former-director-life-sciences-of-telangana-shakthi-nagappan-named-cmd-of-biomanufacturing-firm-preferco/article71529721.ece",
-      "relevance_score": 0.8656,
-      "published_date": "2026-09-30"
-    },
-    {
-      "id": 11530,
-      "title": "Sensex rises 190 points in early trade after two days of losses",
-      "summary": "• Sensex was down by more than 200 points in the previous two days.\n• Index was down more than 1,000 points on Wednesday.\n• SenseX was down over 1,200 points on Tuesday.Sensex was up over 2,100 points on Monday, down about 1,500 points on Friday.SenseX was up more than 2,000 point on Tuesday, down 1,400 point on Monday.",
-      "category": "Economy & Banking",
-      "source": "The Hindu - Business",
-      "url": "https://www.thehindu.com/business/markets/sensex-rises-190-points-in-early-trade-after-two-days-of-losses/article71526807.ece",
-      "relevance_score": 0.864,
-      "published_date": "2026-09-30"
     }
   ],
   "count": 2000,
-  "updated_at": "2026-12-01T03:06:18.543184Z"
+  "updated_at": "2026-12-01T06:23:39.048520Z"
 }
