@@ -1,6 +1,16 @@
 {
   "articles": [
     {
+      "id": 14747,
+      "title": "RBI eases investment norms for FPIs, simplifies access to Indian debt markets",
+      "summary": "• India's debt market is one of the biggest in the world, with $1.2 trillion of debt on the books.\n• The country's debt markets are among the most liquid in the Asia Pacific region, according to FTSE-100 index of leading Asian banks.\n• The rupee has risen against the U.S. dollar in the past week.",
+      "category": "Economy & Banking",
+      "source": "The Hindu - Business",
+      "url": "https://www.thehindu.com/business/Industry/rbi-eases-investment-norms-for-fpis-simplifies-access-to-indian-debt-markets/article71776113.ece",
+      "relevance_score": 0.9757,
+      "published_date": "2026-12-04"
+    },
+    {
       "id": 14741,
       "title": "RBI MPC Outcome Today: 25 Bps Or 50 Bps? Governor Sanjay Malhotra To Announce Repo Rate Decision",
       "summary": "• The Reserve Bank of India’s (RBI) Monetary Policy Committee (MPC) is set to announce its December monetary policy decision today.\n• Markets are closely watching whether the central bank will deliver another interest rate hike of 25 basis points (bps) or opt for a more aggressive 50-bps increase.\n• RBI Governor Sanjay Malhotra will announce the outcome of the three-day MPC meeting.\n• The decision assumes significance as the central bank faces an increasingly complicated growth-inflation equation, with India’s economic activity remaining strong even as retail inflation has breached the RBI’s upper tolerance limit.\n• N18oc_india CNN-News18 is your trusted source for breaking news, updates, and in-depth analysis from around the world.\n• CNN-News18 is dedicated to bringing you the latest news, trends, and insights, helping you stay informed and up-to-date.",
@@ -8,6 +18,16 @@
       "source": "News18 - India",
       "url": "https://www.news18.com/videos/india/rbi-mpc-outcome-today-25-bps-or-50-bps-governor-sanjay-malhotra-to-announce-repo-rate-decision-10452118.html",
       "relevance_score": 0.95,
+      "published_date": "2026-12-04"
+    },
+    {
+      "id": 14766,
+      "title": "PM Modi's Grand Roadshow In Tirupati, Andhra Pradesh | Nari Shakti Harathi Celebrations | News18",
+      "summary": "• Prime Minister Narendra Modi receives a grand welcome in Tirupati, Andhra Pradesh.\n• Thousands of women participate in the 'Nari Shakti Harathi' celebrations.\n• PM Modi is also scheduled to offer prayers at the Sri Venkateswara Swamy Temple.\n• The grand reception features traditional cultural performances, including Thimsa dance, as the state celebrates the passage of the Women's Reservation legislation in Parliament.\n• N18oc_indian18oc_breaking-newsn18oc_politicsCNN-News18 is your trusted source for breaking news, updates, and in-depth analysis from around the world.\n• CNN-News18 is dedicated to bringing you the latest news, trends, and insights, helping you stay informed and up-to-date.",
+      "category": "Polity & Governance",
+      "source": "News18 - India",
+      "url": "https://www.news18.com/videos/india/pm-modi-s-grand-roadshow-in-tirupati-andhra-pradesh-nari-shakti-harathi-celebrations-news18-10452995.html",
+      "relevance_score": 0.94,
       "published_date": "2026-12-04"
     },
     {
@@ -21,22 +41,42 @@
       "published_date": "2026-12-04"
     },
     {
+      "id": 14757,
+      "title": "RBI rolls out 4 measures to boost foreign investment in India",
+      "summary": "• The measures are aimed at attracting more foreign investment to the country.\n• India is one of the fastest growing economies in the world, according to the World Bank.\n• The country is home to some of the world's largest foreign investment centres, including the U.S. and China.\n• India's economy is expected to grow at a rate of more than 7 per cent this year.",
+      "category": "Economy & Banking",
+      "source": "Times of India - Business",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/four-changes-fewer-hurdles-rbi-guv-sanjay-malhotra-rolls-out-measures-to-boost-foreign-investment-in-india/articleshow/136442288.cms",
+      "relevance_score": 0.9282,
+      "published_date": "2026-12-04"
+    },
+    {
+      "id": 14752,
+      "title": "Amarinder Singh joins Congress: A 40-year political journey from CM’s chair to political shifts",
+      "summary": "• Singh has been in the Punjab government since 1971.\n• He has been Punjab's chief minister for the past 40 years.\n• Singh is now a member of the Congress party in the state.\n• He was Punjab's CM from 1971 to 1998.\n• Singh was also Punjab's deputy chief minister from 1998 to 2008.",
+      "category": "Polity & Governance",
+      "source": "Hindustan Times - India",
+      "url": "https://www.hindustantimes.com/india-news/amarinder-singh-joins-congress-a-40-year-political-journey-from-cm-s-chair-to-political-shifts-101796383379219.html",
+      "relevance_score": 0.9203,
+      "published_date": "2026-12-04"
+    },
+    {
+      "id": 14750,
+      "title": "India’s NVS-03 satellite operationalised; Position, Navigation and Timing services resorted",
+      "summary": "• India to launch two more satellites in 2014.\n• India plans to launch four satellites in total in 2014 and five in 2015.\n• The first two satellites will be launched in 2014, the second in 2015, and the third in 2016.",
+      "category": "Science & Technology",
+      "source": "The Hindu - Science",
+      "url": "https://www.thehindu.com/sci-tech/indias-nvs-03-satellite-operationalised-position-navigation-and-timing-services-resorted-gps-navic/article71775827.ece",
+      "relevance_score": 0.9126,
+      "published_date": "2026-12-04"
+    },
+    {
       "id": 14739,
       "title": "Sensex, Nifty recover early losses as investors await RBI policy decision",
       "summary": "• Investors await RBI's decision on interest rates, which is expected to be announced on Friday.\n• Sensex,Nifty recover earlier losses as Investors await Reserve Bank of India's policy decision on rates.\n• Nifty recovers early losses; Sensex and Nifty bounce back from Thursday's losses.Sensex down 0.3%, Nifty up 0.4%.",
       "category": "Economy & Banking",
       "source": "India Today - India",
       "url": "https://www.indiatoday.in/business/market/story/sensex-nifty-recover-early-losses-it-banking-stocks-rbi-policy-decision-3053582-2026-12-04?utm_source=rss",
-      "relevance_score": 0.91,
-      "published_date": "2026-12-04"
-    },
-    {
-      "id": 14732,
-      "title": "Larger Lok Sabha set to face housing, parking challenges after delimitation-linked bills clear Parliament",
-      "summary": "• Lok Sabha will be larger and have more members, making it easier for it to pass legislation.\n• But it will also have to deal with issues such as parking, housing and other issues related to the larger Lok Sabha.\n• The new Lok Sabha is expected to be larger than the previous one, with more members.",
-      "category": "Polity & Governance",
-      "source": "Hindustan Times - India",
-      "url": "https://www.hindustantimes.com/india-news/larger-lok-sabha-set-to-face-housing-parking-challenges-101796326954013.html",
       "relevance_score": 0.91,
       "published_date": "2026-12-04"
     },
@@ -51,6 +91,56 @@
       "published_date": "2026-12-04"
     },
     {
+      "id": 14759,
+      "title": "RBI bites the bullet; raises repo rate by 50 bps; hikes growth, inflation forecasts",
+      "summary": "• RBI also raises growth and inflation forecasts for the year ahead by 0.5% and 1.5%, respectively.\n• The central bank is expected to keep the repo rate at 6.75% for the rest of the year.\n• The repo rate has been held at 6% since December 2008.",
+      "category": "Economy & Banking",
+      "source": "Times of India - Business",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/rbi-bites-the-bullet-raises-repo-rate-by-50-bps-hikes-growth-inflation-forecasts/articleshow/136441198.cms",
+      "relevance_score": 0.91,
+      "published_date": "2026-12-04"
+    },
+    {
+      "id": 14756,
+      "title": "RBI raises repo rate by 50 basis points to 6% amid rising inflation and geopolitical tensions",
+      "summary": "• RBI raises it by 50 bps to 6%, citing rising inflation, geopolitical tensions and rising global economy.\n• RPI is the central bank's benchmark lending rate for the wholesale borrowings of banks.\n• It is used to monitor inflation, interest rates and other key economic indicators.\n• The repo rate is set to stay at 6%.",
+      "category": "Economy & Banking",
+      "source": "Hindustan Times - Business",
+      "url": "https://www.hindustantimes.com/business/rbi-raises-repo-rate-by-50-basis-points-to-6-amid-inflationary-pressures-and-uneven-growth-101796358655422.html",
+      "relevance_score": 0.91,
+      "published_date": "2026-12-04"
+    },
+    {
+      "id": 14760,
+      "title": "President Prorogues Lok Sabha, Rajya Sabha After Delimitation Bill Passage",
+      "summary": "• President Prorogs Lok Sabha and Rajya Parliament after Delimitations Bill Passage in Lok Sabha.\n• Bill was passed by both Houses of Parliament on Thursday.\n• The bill was passed on a voice vote by the Lok Sabha on Thursday night.\n• The vote was in favour of the bill's passage by a majority of 50 votes in both Houses.",
+      "category": "Polity & Governance",
+      "source": "NDTV - India",
+      "url": "https://www.ndtv.com/india-news/president-droupadi-murmu-prorogues-lok-sabha-rajya-sabha-after-delimitation-bill-passage-12417214#publisher=newsstand",
+      "relevance_score": 0.91,
+      "published_date": "2026-12-04"
+    },
+    {
+      "id": 14732,
+      "title": "Larger Lok Sabha set to face housing, parking challenges after delimitation-linked bills clear Parliament",
+      "summary": "• Lok Sabha will be larger and have more members, making it easier for it to pass legislation.\n• But it will also have to deal with issues such as parking, housing and other issues related to the larger Lok Sabha.\n• The new Lok Sabha is expected to be larger than the previous one, with more members.",
+      "category": "Polity & Governance",
+      "source": "Hindustan Times - India",
+      "url": "https://www.hindustantimes.com/india-news/larger-lok-sabha-set-to-face-housing-parking-challenges-101796326954013.html",
+      "relevance_score": 0.91,
+      "published_date": "2026-12-04"
+    },
+    {
+      "id": 14763,
+      "title": "Supreme Court upholds Adani's Dharavi project win, dismisses Seclink challenge",
+      "summary": "• Adani says it is working with the Indian government on the project.\n• The Supreme Court says Adani will be allowed to proceed with the project as planned.\n• The project is expected to be completed by 2018.\n• The Adani-led consortium says the project will help create jobs in the area.",
+      "category": "Science & Technology",
+      "source": "LiveMint - News",
+      "url": "https://www.livemint.com/news/adani-group-dharavi-redevelopment-project-supreme-court-seclink-technologies-adani-properties-mumbai-11796361439325.html",
+      "relevance_score": 0.8931,
+      "published_date": "2026-12-04"
+    },
+    {
       "id": 14735,
       "title": "France, UK to co-host talks with 40 nations regarding Russia's 'shadow fleet'",
       "summary": "• France, UK to co-host talks with 40 nations regarding Russia's 'shadow fleet' Russia has been accused of sending a fleet of up to 100 submarines to the Baltic states.\n• Russia has denied the claims, saying it is only sending a small number of vessels to the Baltics and the Caspian Sea.\n• France and the UK will be hosting the talks in Paris on November 25.",
@@ -58,6 +148,26 @@
       "source": "Hindustan Times - World",
       "url": "https://www.hindustantimes.com/world-news/france-uk-co-host-talks-with-40-nations-regarding-russias-shadow-fleet-101796348324625.html",
       "relevance_score": 0.8685,
+      "published_date": "2026-12-04"
+    },
+    {
+      "id": 14746,
+      "title": "RBI MPC Meeting highlights: Economy demonstrates resilience amid global uncertainty: RBI Governor",
+      "summary": "• RBI Governor Raghuram Rajan: India's economy has shown resilience in the face of uncertainty.\n• Rajan says the economy is showing signs of strength despite the global economic headwinds.\n• The MPC met to discuss the state of the Indian economy and the outlook for the economy in the future.\n• The meeting was held at the RBI's headquarters in Mumbai.",
+      "category": "Economy & Banking",
+      "source": "The Hindu - Business",
+      "url": "https://www.thehindu.com/business/Economy/rbi-mpc-meeting-today-live-december-4-2026-repo-rate/article71775741.ece",
+      "relevance_score": 0.8672,
+      "published_date": "2026-12-04"
+    },
+    {
+      "id": 14764,
+      "title": "Italjet Dragster 300, 459, 700 launched in India, prices start at Rs 5.99 lakh",
+      "summary": "• Italjet dragster has a top speed of 300kmph and can reach speeds of up to 700kmph.\n• The car is powered by a single engine that can reach up to 300 kmph and has a range of more than 500km.\n• It was launched at a launch event in New Delhi last week.",
+      "category": "Science & Technology",
+      "source": "India Today - India",
+      "url": "https://www.indiatoday.in/auto/bikes/story/italjet-dragster-300-459-700-launched-in-india-prices-start-at-rs-599-lakh-3054031-2026-12-04?utm_source=rss",
+      "relevance_score": 0.8601,
       "published_date": "2026-12-04"
     },
     {
@@ -81,6 +191,26 @@
       "published_date": "2026-12-04"
     },
     {
+      "id": 14742,
+      "title": "Special meetings on Dec. 10 to elect MPP Presidents, Vice-Presidents",
+      "summary": "• MPP members will vote on December 10 for new president and vice-president.\n• The vote will take place at a special meeting of the MPP board of directors.\n• The election will be followed by a special election on December 12.",
+      "category": "Polity & Governance",
+      "source": "The Hindu - National",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/special-meetings-on-dec-10-to-elect-mpp-presidents-vice-presidents/article71776685.ece",
+      "relevance_score": 0.8463,
+      "published_date": "2026-12-04"
+    },
+    {
+      "id": 14761,
+      "title": "All India Sainik School Admission 2027: Testing Agency Extends Application Deadline, Check Details",
+      "summary": "• All India Sainsik School admission 2027 is open to boys and girls from all over the country.\n• Testing Agency extends Application Deadline to December 31, 2017.\n• All Indian Sainiks can apply for admission to Sainsiks in any of the top schools in India.",
+      "category": "Science & Technology",
+      "source": "NDTV - India",
+      "url": "https://www.ndtv.com/education/all-india-sainik-school-admission-2027-testing-agency-extends-application-deadline-check-details-12416897#publisher=newsstand",
+      "relevance_score": 0.8447,
+      "published_date": "2026-12-04"
+    },
+    {
       "id": 14730,
       "title": "Big Tech races to protect encryption from AI and quantum computers",
       "summary": "• Tech companies are scrambling to find ways to make encryption more secure.\n• Some are turning to quantum computers to help them crack encryption.\n• Others are using them to make it easier for people to share their data with loved ones.\n• The technology could also be used to protect data in the future, experts say.",
@@ -88,6 +218,26 @@
       "source": "The Hindu - Technology",
       "url": "https://www.thehindu.com/sci-tech/technology/big-tech-races-to-protect-encryption-from-ai-and-quantum-computers/article71775703.ece",
       "relevance_score": 0.8424,
+      "published_date": "2026-12-04"
+    },
+    {
+      "id": 14754,
+      "title": "Iran courts its neighbours as it seeks relief from US blockade and sanctions",
+      "summary": "• Iran has been targeted by the U.S. and its allies for its nuclear program.\n• Iran is also accused of trying to build a nuclear plant in the city of Qom.\n• Iran also has been accused of testing the waters of a nuclear weapon with a nuclear facility in Qusar-e-Zahab.",
+      "category": "International Relations",
+      "source": "Hindustan Times - World",
+      "url": "https://www.hindustantimes.com/world-news/iran-courts-its-neighbours-as-it-seeks-relief-from-us-blockade-and-sanctions-101796368582760.html",
+      "relevance_score": 0.8307,
+      "published_date": "2026-12-04"
+    },
+    {
+      "id": 14745,
+      "title": "Galaxy Health targets ₹2,000-cr. premiums in three years; launches cardiac-specific policy",
+      "summary": "• Galaxy Health targets  $1.5 billion in annual revenue from the sale of its health insurance plans.\n• The company also plans to launch a range of new products and services in the next three years.\n• It has already signed a deal with Airtel, which will launch its own health insurance service in India.",
+      "category": "Science & Technology",
+      "source": "The Hindu - Business",
+      "url": "https://www.thehindu.com/business/galaxy-health-targets-2000-cr-premiums-in-three-years-launches-cardiac-specific-policy/article71776737.ece",
+      "relevance_score": 0.8289,
       "published_date": "2026-12-04"
     },
     {
@@ -101,6 +251,16 @@
       "published_date": "2026-12-04"
     },
     {
+      "id": 14753,
+      "title": "India has what it takes to be a sustainable aviation fuel powerhouse: Airbus’s Julie Kitcher",
+      "summary": "• India is one of the fastest-growing economies in the world, according to the World Bank.\n• It is also the fastest growing economy in Asia, with a population of more than 100 million people.\n• The country is home to some of the world's largest oil refineries and refineries.",
+      "category": "Science & Technology",
+      "source": "Hindustan Times - India",
+      "url": "https://www.hindustantimes.com/india-news/india-has-what-it-takes-to-be-a-sustainable-aviation-fuel-powerhouse-airbus-s-julie-kitcher-101796366686164.html",
+      "relevance_score": 0.811,
+      "published_date": "2026-12-04"
+    },
+    {
       "id": 14734,
       "title": "Promote police work online: Key takeaways from Delhi Police’s social media training",
       "summary": "• Delhi Police to train officers on how to use Twitter, Facebook and other social media to promote their work online.\n• Police will also be taught how to manage social media accounts and use them for investigations and investigations.\n• The training will take place in Delhi and other cities across the country.\n• For confidential support call the Samaritans on 08457 90 90 90, visit a local Samaritans branch or click here.",
@@ -108,6 +268,26 @@
       "source": "Hindustan Times - India",
       "url": "https://www.hindustantimes.com/india-news/promote-police-work-online-key-takeaways-from-delhi-police-s-social-media-training-101796346881883.html",
       "relevance_score": 0.8059,
+      "published_date": "2026-12-04"
+    },
+    {
+      "id": 14767,
+      "title": "The World Now Has Over 3,300 Billionaires, A Third Of Them Are In US",
+      "summary": "• A third of them are in the U.S., according to a new report.\n• The world now has over 3,000 billionaires, according to the World Economic Forum.\n• The number is expected to rise to over 4,000 by the end of the year.\n• Estimates that there are over 2,000 billionaires in the world.",
+      "category": "International Relations",
+      "source": "News18 - World",
+      "url": "https://www.news18.com/world/the-world-now-has-over-3300-billionaires-a-third-of-them-are-in-us-ws-lrt-10452905.html",
+      "relevance_score": 0.8052,
+      "published_date": "2026-12-04"
+    },
+    {
+      "id": 14765,
+      "title": "‘PM Modi Never Gave Up On His Commitment’: Nitin Nabin On Women's Reservation Bill | Exclusive",
+      "summary": "• “PM Modi never gave up on His commitment,’ Nabin said.\n• � “He never gave in to fear.” “I am a woman.\n• I want to be a woman,” she said.",
+      "category": "Polity & Governance",
+      "source": "News18 - India",
+      "url": "https://www.news18.com/india/pm-modi-never-gave-up-on-his-commitment-nitin-nabin-on-womens-reservation-bill-exclusive-10453258.html",
+      "relevance_score": 0.8033,
       "published_date": "2026-12-04"
     },
     {
@@ -151,32 +331,12 @@
       "published_date": "2026-12-03"
     },
     {
-      "id": 14702,
-      "title": "33% Women’s Quota: Parliament Takes Major Step Towards Equal Representation | Rajya Sabha | News18",
-      "summary": "• The Constitution (132nd Amendment) Bill seeks to operationalise 33% reservation for women in the Lok Sabha and state assemblies.\n• The accompanying legislation provides for delimitation and changes to the legislative framework for Union Territories.\n• The Rajya Sabha has backed the three-bill legislative package by 177 votes to 65, marking a major step towards expanding women’s participation in Parliament and state legislatures.\n• CNN-News18 is your trusted source for breaking news, updates and in-depth analysis from around the world.\n• A historic moment for women’s political representation in India.\n• CNN-News18 is dedicated to bringing you the latest news, trends, and insights, helping you stay informed and up-to-date.",
+      "id": 14699,
+      "title": "PM Modi Thanks MPs For Women’s Quota Bill: 'This Is Just The Beginning' | Breaking News | News18",
+      "summary": "• Prime Minister Narendra Modi hails passage of three key bills linked to women’s reservation and delimitation.\n• PM Modi thanks MPs and political parties who supported the legislation, saying that placing national interest above partisan politics had strengthened Indian democracy.\n• The proposed changes are linked to the implementation of 33% reservation for women in the Lok Sabha and state legislative assemblies.\n• Watch PM Modi's full address and his message on Nari Shakti and the future of Indian democracy here.\n• CNN-News18 is dedicated to bringing you the latest news, trends, and insights, helping you stay informed and up-to-date.\n• Follow Every Breaking Story LIVE 🔴Watch News18 LIVE 24x7: https://youtube.com/live/rfDx1HMvXbQFollow us on Google: news18.co/cn18gFollow CNN News18 on X: https://x.com/CNNnews18Follow CNN News18 on Instagram: https://www.instagram.com/cnnnews18/Follow CNN News18 on Facebook: facebook.com/cnnnews18….",
       "category": "Polity & Governance",
       "source": "News18 - India",
-      "url": "https://www.news18.com/videos/breaking-news/33-women-s-quota-parliament-takes-major-step-towards-equal-representation-rajya-sabha-news18-10451315.html",
-      "relevance_score": 0.95,
-      "published_date": "2026-12-03"
-    },
-    {
-      "id": 14664,
-      "title": "Delimitation Vote Shock: MPs Deny Cross-Voting, Question Official Records | Lok Sabha | News18",
-      "summary": "• The Bill cleared the Lower House with 363 votes in favour and 166 against.\n• The voting records have raised questions over party discipline and loyalty within the INDIA bloc.\n• MPs including RJD’s Misa Bharti and Independent MP Pappu Yadav have disputed claims that they voted in favour, with some lawmakers alleging discrepancies in the recording of their votes.\n• The Bill is linked to the implementation of 33% women's reservation and the proposed delimitation exercise.\n• The Bill, linked to the implementation of 33% women’s reservation and the proposed delimitation exercise, cleared the Lower House with 363 votes in favour and 166 against, while one MP abstained.The voting records have raised questions over party discipline and loyalty within the INDIA bloc.\n• The Lok Sabha vote on the Constitution (132nd Amendment) Bill has triggered a political controversy, with official voting records showing several Opposition MPs supporting the legislation despite their parties opposing it.",
-      "category": "Polity & Governance",
-      "source": "News18 - India",
-      "url": "https://www.news18.com/videos/breaking-news/delimitation-vote-shock-mps-deny-cross-voting-question-official-records-lok-sabha-news18-10450630.html",
-      "relevance_score": 0.95,
-      "published_date": "2026-12-03"
-    },
-    {
-      "id": 14685,
-      "title": "Women's Reservation: Could Constituency Rotation Limit Women MPs' Political Growth? | News18",
-      "summary": "• The proposed 33% reservation for women in Parliament and state assemblies is intended to expand women's participation in India's political decision-making.\n• Under the constitutional framework, reserved constituencies are to be rotated after subsequent delimitation exercises, rather than automatically after every election.\n• The Delimitation (Second) Bill, 2026, proposes giving the Delimitations Commission authority to decide how reserved seats are allotted by rotation.\n• -newsn18oc_india CNN-News18 is your trusted source for breaking news, updates, and in-depth analysis from around the world.\n• CNN-News18 is dedicated to bringing you the latest news, trends, and insights, helping you stay informed and up-to-date.\n• Follow Every Breaking Story LIVE 🔴Watch News18 LIVE 24x7: https://youtube.com/live/rfDx1HMvXbQFollow us on Google: news18.co/cn18gFollow CNN News18 on X: https://x.com/CNNnews18Follow CNN News18 on Instagram: https://www.instagram.com/cnnnews18/Follow CNN News18 on Facebook: facebook.com/cnnnews18….",
-      "category": "Polity & Governance",
-      "source": "News18 - India",
-      "url": "https://www.news18.com/videos/breaking-news/women-s-reservation-could-constituency-rotation-limit-women-mps-political-growth-news18-10451347.html",
+      "url": "https://www.news18.com/videos/india/pm-modi-thanks-mps-for-women-s-quota-bill-this-is-just-the-beginning-breaking-news-news18-10451679.html",
       "relevance_score": 0.95,
       "published_date": "2026-12-03"
     },
@@ -191,22 +351,12 @@
       "published_date": "2026-12-03"
     },
     {
-      "id": 14686,
-      "title": "Rajya Sabha Takes Up Historic Women's Reservation And Delimitation Bills | Bill Voting | News18",
-      "summary": "• A crucial parliamentary moment unfolds in the Rajya Sabha as members take up three major pieces of legislation linked to delimitation and women's reservation.\n• At the centre of the debate is the Constitution (132nd Amendment) Bill, 2026.\n• The package proposes a 50% increase in the strength of the Lok Sabha and state assemblies, followed by a delimitation exercise to redraw constituencies.\n• The proposed constitutional amendment seeks to pave the way for 33% reservation for women.\n• At the centre of the debate is the Constitution (132nd Amendment) Bill, 2026, alongside the Delimitation (Second) Bill, 2026 and the Union Territories Laws (Amendment) Second Bill, 2026.The proposed constitutional amendment seeks to pave the way for 33% reservation for women in the Lok Sabha and….\n• -newsn18oc_indiaCNN-News18 is your trusted source for breaking news, updates, and in-depth analysis from around the world.",
+      "id": 14702,
+      "title": "33% Women’s Quota: Parliament Takes Major Step Towards Equal Representation | Rajya Sabha | News18",
+      "summary": "• The Constitution (132nd Amendment) Bill seeks to operationalise 33% reservation for women in the Lok Sabha and state assemblies.\n• The accompanying legislation provides for delimitation and changes to the legislative framework for Union Territories.\n• The Rajya Sabha has backed the three-bill legislative package by 177 votes to 65, marking a major step towards expanding women’s participation in Parliament and state legislatures.\n• CNN-News18 is your trusted source for breaking news, updates and in-depth analysis from around the world.\n• A historic moment for women’s political representation in India.\n• CNN-News18 is dedicated to bringing you the latest news, trends, and insights, helping you stay informed and up-to-date.",
       "category": "Polity & Governance",
       "source": "News18 - India",
-      "url": "https://www.news18.com/videos/breaking-news/rajya-sabha-takes-up-historic-women-s-reservation-and-delimitation-bills-bill-voting-news18-10451252.html",
-      "relevance_score": 0.95,
-      "published_date": "2026-12-03"
-    },
-    {
-      "id": 14699,
-      "title": "PM Modi Thanks MPs For Women’s Quota Bill: 'This Is Just The Beginning' | Breaking News | News18",
-      "summary": "• Prime Minister Narendra Modi hails passage of three key bills linked to women’s reservation and delimitation.\n• PM Modi thanks MPs and political parties who supported the legislation, saying that placing national interest above partisan politics had strengthened Indian democracy.\n• The proposed changes are linked to the implementation of 33% reservation for women in the Lok Sabha and state legislative assemblies.\n• Watch PM Modi's full address and his message on Nari Shakti and the future of Indian democracy here.\n• CNN-News18 is dedicated to bringing you the latest news, trends, and insights, helping you stay informed and up-to-date.\n• Follow Every Breaking Story LIVE 🔴Watch News18 LIVE 24x7: https://youtube.com/live/rfDx1HMvXbQFollow us on Google: news18.co/cn18gFollow CNN News18 on X: https://x.com/CNNnews18Follow CNN News18 on Instagram: https://www.instagram.com/cnnnews18/Follow CNN News18 on Facebook: facebook.com/cnnnews18….",
-      "category": "Polity & Governance",
-      "source": "News18 - India",
-      "url": "https://www.news18.com/videos/india/pm-modi-thanks-mps-for-women-s-quota-bill-this-is-just-the-beginning-breaking-news-news18-10451679.html",
+      "url": "https://www.news18.com/videos/breaking-news/33-women-s-quota-parliament-takes-major-step-towards-equal-representation-rajya-sabha-news18-10451315.html",
       "relevance_score": 0.95,
       "published_date": "2026-12-03"
     },
@@ -217,6 +367,36 @@
       "category": "Polity & Governance",
       "source": "News18 - India",
       "url": "https://www.news18.com/videos/breaking-news/rajya-sabha-braces-for-big-vote-what-are-the-numbers-for-delimitation-bills-nda-news18-10450664.html",
+      "relevance_score": 0.95,
+      "published_date": "2026-12-03"
+    },
+    {
+      "id": 14664,
+      "title": "Delimitation Vote Shock: MPs Deny Cross-Voting, Question Official Records | Lok Sabha | News18",
+      "summary": "• The Bill cleared the Lower House with 363 votes in favour and 166 against.\n• The voting records have raised questions over party discipline and loyalty within the INDIA bloc.\n• MPs including RJD’s Misa Bharti and Independent MP Pappu Yadav have disputed claims that they voted in favour, with some lawmakers alleging discrepancies in the recording of their votes.\n• The Bill is linked to the implementation of 33% women's reservation and the proposed delimitation exercise.\n• The Bill, linked to the implementation of 33% women’s reservation and the proposed delimitation exercise, cleared the Lower House with 363 votes in favour and 166 against, while one MP abstained.The voting records have raised questions over party discipline and loyalty within the INDIA bloc.\n• The Lok Sabha vote on the Constitution (132nd Amendment) Bill has triggered a political controversy, with official voting records showing several Opposition MPs supporting the legislation despite their parties opposing it.",
+      "category": "Polity & Governance",
+      "source": "News18 - India",
+      "url": "https://www.news18.com/videos/breaking-news/delimitation-vote-shock-mps-deny-cross-voting-question-official-records-lok-sabha-news18-10450630.html",
+      "relevance_score": 0.95,
+      "published_date": "2026-12-03"
+    },
+    {
+      "id": 14686,
+      "title": "Rajya Sabha Takes Up Historic Women's Reservation And Delimitation Bills | Bill Voting | News18",
+      "summary": "• A crucial parliamentary moment unfolds in the Rajya Sabha as members take up three major pieces of legislation linked to delimitation and women's reservation.\n• At the centre of the debate is the Constitution (132nd Amendment) Bill, 2026.\n• The package proposes a 50% increase in the strength of the Lok Sabha and state assemblies, followed by a delimitation exercise to redraw constituencies.\n• The proposed constitutional amendment seeks to pave the way for 33% reservation for women.\n• At the centre of the debate is the Constitution (132nd Amendment) Bill, 2026, alongside the Delimitation (Second) Bill, 2026 and the Union Territories Laws (Amendment) Second Bill, 2026.The proposed constitutional amendment seeks to pave the way for 33% reservation for women in the Lok Sabha and….\n• -newsn18oc_indiaCNN-News18 is your trusted source for breaking news, updates, and in-depth analysis from around the world.",
+      "category": "Polity & Governance",
+      "source": "News18 - India",
+      "url": "https://www.news18.com/videos/breaking-news/rajya-sabha-takes-up-historic-women-s-reservation-and-delimitation-bills-bill-voting-news18-10451252.html",
+      "relevance_score": 0.95,
+      "published_date": "2026-12-03"
+    },
+    {
+      "id": 14685,
+      "title": "Women's Reservation: Could Constituency Rotation Limit Women MPs' Political Growth? | News18",
+      "summary": "• The proposed 33% reservation for women in Parliament and state assemblies is intended to expand women's participation in India's political decision-making.\n• Under the constitutional framework, reserved constituencies are to be rotated after subsequent delimitation exercises, rather than automatically after every election.\n• The Delimitation (Second) Bill, 2026, proposes giving the Delimitations Commission authority to decide how reserved seats are allotted by rotation.\n• -newsn18oc_india CNN-News18 is your trusted source for breaking news, updates, and in-depth analysis from around the world.\n• CNN-News18 is dedicated to bringing you the latest news, trends, and insights, helping you stay informed and up-to-date.\n• Follow Every Breaking Story LIVE 🔴Watch News18 LIVE 24x7: https://youtube.com/live/rfDx1HMvXbQFollow us on Google: news18.co/cn18gFollow CNN News18 on X: https://x.com/CNNnews18Follow CNN News18 on Instagram: https://www.instagram.com/cnnnews18/Follow CNN News18 on Facebook: facebook.com/cnnnews18….",
+      "category": "Polity & Governance",
+      "source": "News18 - India",
+      "url": "https://www.news18.com/videos/breaking-news/women-s-reservation-could-constituency-rotation-limit-women-mps-political-growth-news18-10451347.html",
       "relevance_score": 0.95,
       "published_date": "2026-12-03"
     },
@@ -261,22 +441,12 @@
       "published_date": "2026-12-03"
     },
     {
-      "id": 14660,
-      "title": "Cross-Voting, Dissent, Blame Game: What Happened To INDIA Bloc Unity? | Congress | News18",
-      "summary": "• The Delimitation and Women’s Reservation Bills have triggered a major political test for the INDIA bloc.\n• The Constitution (132nd Amendment) Bill cleared the Lok Sabha with 363 votes in favour and 166 against.\n• The numbers also revealed cross-voting claims, absences and dissent among Opposition lawmakers.\n• Reports identified nine Opposition MPs who voted in favour, while several others disputed allegations about how they had voted.\n• -newsn18oc_india CNN-News18 is your trusted source for breaking news, updates, and in-depth analysis from around the world.\n• CNN-News18 is dedicated to bringing you the latest news, trends, and insights, helping you stay informed and up-to-date.",
+      "id": 14637,
+      "title": "Kiren Rijiju Urges Opposition To Back Delimitation Bill In Rajya Sabha | INDIA Bloc | News18",
+      "summary": "• Union Parliamentary Affairs Minister Kiren Rijiju has appealed to Opposition parties to reconsider their position and support the Delimitation Bills.\n• He urged them to have a ‘change of heart’ ahead of the crucial vote.\n• He said the government had given Opposition MPs ample opportunity to express their views and hoped they would join the ruling alliance in supporting the legislation.\n• CNN-News18 is your trusted source for breaking news, updates and in-depth analysis from around the world.\n• CNN-News18 is dedicated to bringing you the latest news, trends, and insights, helping you stay informed and up-to-date.\n• Follow Every Breaking Story LIVE 🔴Watch News18 LIVE 24x7: https://youtube.com/live/rfDx1HMvXbQFollow us on Google: news18.co/cn18gFollow CNN News18 on X: https://x.com/CNNnews18Follow CNN News18 on Instagram: https://www.instagram.com/cnnnews18/Follow CNN News18 on Facebook: facebook.com/cnnnews18….",
       "category": "Polity & Governance",
       "source": "News18 - India",
-      "url": "https://www.news18.com/videos/breaking-news/cross-voting-dissent-blame-game-what-happened-to-india-bloc-unity-congress-news18-10450976.html",
-      "relevance_score": 0.94,
-      "published_date": "2026-12-03"
-    },
-    {
-      "id": 14698,
-      "title": "From Tirupati To Madurai: PM Modi’s Temple Visit Plans After Historic Moment | BREAKING | News 18",
-      "summary": "• Prime Minister Narendra Modi calls this the country's most historic moment since Independence.\n• PM Modi says he will visit Tirupati the following day to seek blessings and travel to Madurai on December 6 to seek the blessings of Lord Murugan.\n• His announcement comes after Parliament's passage of the key bills linked to women's reservation and delimitation.\n• Watch PM Modi's remarks from BJP headquarters in Delhi.\n• CNN-News18 is dedicated to bringing you the latest news, trends, and insights, helping you stay informed and up-to-date.\n• Follow Every Breaking Story LIVE 🔴Watch News18 LIVE 24x7: https://youtube.com/live/rfDx1HMvXbQFollow us on Google: news18.co/cn18gFollow CNN News18 on X: https://x.com/CNNnews18Follow CNN News18 on Instagram: https://www.instagram.com/cnnnews18/Follow CNN News18 on Facebook: facebook.com/cnnnews18….",
-      "category": "Polity & Governance",
-      "source": "News18 - India",
-      "url": "https://www.news18.com/videos/breaking/from-tirupati-to-madurai-pm-modi-s-temple-visit-plans-after-historic-moment-breaking-news-18-10451752.html",
+      "url": "https://www.news18.com/videos/breaking-news/kiren-rijiju-urges-opposition-to-back-delimitation-bill-in-rajya-sabha-india-bloc-news18-10450532.html",
       "relevance_score": 0.94,
       "published_date": "2026-12-03"
     },
@@ -311,22 +481,22 @@
       "published_date": "2026-12-03"
     },
     {
-      "id": 14715,
-      "title": "Women's Quota And Delimitation Bills Passed: PM Modi Receives Grand Welcome At BJP Office | News18",
-      "summary": "• Prime Minister Narendra Modi received a grand welcome at the BJP headquarters in Delhi.\n• The passage of the Women's Reservation Bill has brought renewed focus to women's representation and political participation in India.\n• The proposed 33% quota is being highlighted as a significant step towards expanding opportunities for women in Parliament and strengthening their role in policymaking.\n• CNN-News18 is your trusted source for breaking news, updates and in-depth analysis from around the world.\n• CNN-News18 is dedicated to bringing you the latest news, trends, and insights, helping you stay informed and up-to-date.\n• Follow Every Breaking Story LIVE 🔴Watch News18 LIVE 24x7: https://youtube.com/live/rfDx1HMvXbQFollow us on Google: news18.co/cn18gFollow CNN News18 on X: https://x.com/CNNnews18Follow CNN News18 on Instagram: https://www.instagram.com/cnnnews18/Follow CNN News18 on Facebook: facebook.com/cnnnews18….",
+      "id": 14698,
+      "title": "From Tirupati To Madurai: PM Modi’s Temple Visit Plans After Historic Moment | BREAKING | News 18",
+      "summary": "• Prime Minister Narendra Modi calls this the country's most historic moment since Independence.\n• PM Modi says he will visit Tirupati the following day to seek blessings and travel to Madurai on December 6 to seek the blessings of Lord Murugan.\n• His announcement comes after Parliament's passage of the key bills linked to women's reservation and delimitation.\n• Watch PM Modi's remarks from BJP headquarters in Delhi.\n• CNN-News18 is dedicated to bringing you the latest news, trends, and insights, helping you stay informed and up-to-date.\n• Follow Every Breaking Story LIVE 🔴Watch News18 LIVE 24x7: https://youtube.com/live/rfDx1HMvXbQFollow us on Google: news18.co/cn18gFollow CNN News18 on X: https://x.com/CNNnews18Follow CNN News18 on Instagram: https://www.instagram.com/cnnnews18/Follow CNN News18 on Facebook: facebook.com/cnnnews18….",
       "category": "Polity & Governance",
       "source": "News18 - India",
-      "url": "https://www.news18.com/videos/india/women-s-quota-and-delimitation-bills-passed-pm-modi-receives-grand-welcome-at-bjp-office-news18-10451659.html",
+      "url": "https://www.news18.com/videos/breaking/from-tirupati-to-madurai-pm-modi-s-temple-visit-plans-after-historic-moment-breaking-news-18-10451752.html",
       "relevance_score": 0.94,
       "published_date": "2026-12-03"
     },
     {
-      "id": 14637,
-      "title": "Kiren Rijiju Urges Opposition To Back Delimitation Bill In Rajya Sabha | INDIA Bloc | News18",
-      "summary": "• Union Parliamentary Affairs Minister Kiren Rijiju has appealed to Opposition parties to reconsider their position and support the Delimitation Bills.\n• He urged them to have a ‘change of heart’ ahead of the crucial vote.\n• He said the government had given Opposition MPs ample opportunity to express their views and hoped they would join the ruling alliance in supporting the legislation.\n• CNN-News18 is your trusted source for breaking news, updates and in-depth analysis from around the world.\n• CNN-News18 is dedicated to bringing you the latest news, trends, and insights, helping you stay informed and up-to-date.\n• Follow Every Breaking Story LIVE 🔴Watch News18 LIVE 24x7: https://youtube.com/live/rfDx1HMvXbQFollow us on Google: news18.co/cn18gFollow CNN News18 on X: https://x.com/CNNnews18Follow CNN News18 on Instagram: https://www.instagram.com/cnnnews18/Follow CNN News18 on Facebook: facebook.com/cnnnews18….",
+      "id": 14660,
+      "title": "Cross-Voting, Dissent, Blame Game: What Happened To INDIA Bloc Unity? | Congress | News18",
+      "summary": "• The Delimitation and Women’s Reservation Bills have triggered a major political test for the INDIA bloc.\n• The Constitution (132nd Amendment) Bill cleared the Lok Sabha with 363 votes in favour and 166 against.\n• The numbers also revealed cross-voting claims, absences and dissent among Opposition lawmakers.\n• Reports identified nine Opposition MPs who voted in favour, while several others disputed allegations about how they had voted.\n• -newsn18oc_india CNN-News18 is your trusted source for breaking news, updates, and in-depth analysis from around the world.\n• CNN-News18 is dedicated to bringing you the latest news, trends, and insights, helping you stay informed and up-to-date.",
       "category": "Polity & Governance",
       "source": "News18 - India",
-      "url": "https://www.news18.com/videos/breaking-news/kiren-rijiju-urges-opposition-to-back-delimitation-bill-in-rajya-sabha-india-bloc-news18-10450532.html",
+      "url": "https://www.news18.com/videos/breaking-news/cross-voting-dissent-blame-game-what-happened-to-india-bloc-unity-congress-news18-10450976.html",
       "relevance_score": 0.94,
       "published_date": "2026-12-03"
     },
@@ -341,23 +511,13 @@
       "published_date": "2026-12-03"
     },
     {
-      "id": 14677,
-      "title": "Delimitation Bill Clears Parliament, Lok Sabha Seats May Rise To 850",
-      "summary": "• Lok Sabha seats may rise to 850 under the new bill, according to a report by the Indian Institute of Public Policy and Advocacy.\n• The report was published by the Centre for American Progress on Wednesday.\n• The bill was introduced by the Center for American progress and Policy, a think tank based in Washington, DC.",
+      "id": 14715,
+      "title": "Women's Quota And Delimitation Bills Passed: PM Modi Receives Grand Welcome At BJP Office | News18",
+      "summary": "• Prime Minister Narendra Modi received a grand welcome at the BJP headquarters in Delhi.\n• The passage of the Women's Reservation Bill has brought renewed focus to women's representation and political participation in India.\n• The proposed 33% quota is being highlighted as a significant step towards expanding opportunities for women in Parliament and strengthening their role in policymaking.\n• CNN-News18 is your trusted source for breaking news, updates and in-depth analysis from around the world.\n• CNN-News18 is dedicated to bringing you the latest news, trends, and insights, helping you stay informed and up-to-date.\n• Follow Every Breaking Story LIVE 🔴Watch News18 LIVE 24x7: https://youtube.com/live/rfDx1HMvXbQFollow us on Google: news18.co/cn18gFollow CNN News18 on X: https://x.com/CNNnews18Follow CNN News18 on Instagram: https://www.instagram.com/cnnnews18/Follow CNN News18 on Facebook: facebook.com/cnnnews18….",
       "category": "Polity & Governance",
-      "source": "NDTV - India",
-      "url": "https://www.ndtv.com/india-news/delimitation-bill-rajya-sabha-delimitation-bill-clears-parliament-lok-sabha-seats-may-rise-to-850-12412003#publisher=newsstand",
-      "relevance_score": 0.91,
-      "published_date": "2026-12-03"
-    },
-    {
-      "id": 14671,
-      "title": "In Rajya Sabha vote, govt gets support of non-NDA parties on delimitation-linked bills",
-      "summary": "• In Lok Sabha, Naveen Patnaik, Ravi Agrawal, Shivraj Singh Chouhan among those who voted in favour of the bill.\n• The bill was passed by the Lok Sabha with the support of 11 of the 14 opposition parties.\n• The vote was boycotted by the BJP-led opposition.",
-      "category": "Polity & Governance",
-      "source": "Hindustan Times - India",
-      "url": "https://www.hindustantimes.com/india-news/in-rajya-sabha-vote-govt-gets-support-of-non-nda-parties-on-delimitation-linked-bill-101796294490441.html",
-      "relevance_score": 0.91,
+      "source": "News18 - India",
+      "url": "https://www.news18.com/videos/india/women-s-quota-and-delimitation-bills-passed-pm-modi-receives-grand-welcome-at-bjp-office-news18-10451659.html",
+      "relevance_score": 0.94,
       "published_date": "2026-12-03"
     },
     {
@@ -367,16 +527,6 @@
       "category": "Polity & Governance",
       "source": "News18 - India",
       "url": "https://www.news18.com/videos/raw-report/modi-delivers-nari-shakti-promise-has-nda-re-engineered-national-politics-raw-report-10451940.html",
-      "relevance_score": 0.91,
-      "published_date": "2026-12-03"
-    },
-    {
-      "id": 14638,
-      "title": "DMK MP Kanimozhi’s Delhi Residence Put Under Tight Security After Vandalism | Congress | News18",
-      "summary": "• Security tightened outside DMK MP Kanimozhi Karunanidhi’s official residence in Delhi.\n• Indian Youth Congress workers allegedly vandalised the property and spray-painted the word “gaddar” (traitor) outside the entrance.\n• Incident followed the DMK’S decision to support the Delimitation Bills in the Lok Sabha, despite the Congress opposing the legislation.\n• Youth Congress workers targeted Kanimozhi over the party’s stand, triggering a fresh confrontation between the two former allies in the INDIA bloc.\n• -newsn18oc_indiaCNN-News18 is your trusted source for breaking news, updates, and in-depth analysis from around the world.\n• CNN-News18 is dedicated to bringing you the latest news, trends, and insights, helping you stay informed and up-to-date.",
-      "category": "Polity & Governance",
-      "source": "News18 - India",
-      "url": "https://www.news18.com/videos/breaking-news/dmk-mp-kanimozhi-s-delhi-residence-put-under-tight-security-after-vandalism-congress-news18-10450513.html",
       "relevance_score": 0.91,
       "published_date": "2026-12-03"
     },
@@ -391,12 +541,62 @@
       "published_date": "2026-12-03"
     },
     {
+      "id": 14640,
+      "title": "Delimitation Bill in Rajya Sabha: How the numbers are stacked up in Upper House of Parliament",
+      "summary": "• The Bill was passed by the Upper House in a voice vote.\n• The bill was introduced by the PM in the second week of the Budget Session of the Parliament.\n• It is the first bill to be passed by both Houses of Parliament at the same time.",
+      "category": "Polity & Governance",
+      "source": "The Hindu - National",
+      "url": "https://www.thehindu.com/news/national/delimitation-bill-rajya-sabha-numbers-in-upper-house-of-parliament-voting/article71768971.ece",
+      "relevance_score": 0.91,
+      "published_date": "2026-12-03"
+    },
+    {
       "id": 14636,
       "title": "After Lok Sabha, Delimitation Bills Move To Rajya Sabha As NDA Looks To Cross Numbers Hurdle",
       "summary": "• Delimitations Bills Move to Rajya Parliament as NDA looks To Cross numbers Hurdles.\n• Delicitation Bills move to Rajaya Sabha as NGA Looks Tocross Numbers Houdle.Delimitation Bill moves to Lok Sabha after Lok Sabha.\n• Delimsitation Bill moved to Rajiya Sabha after LK Sabha.",
       "category": "Polity & Governance",
       "source": "News18 - India",
       "url": "https://www.news18.com/india/parliament-special-session-today-rajya-sabha-womens-reservation-delimitation-bills-voting-opposition-debate-ws-l-10450492.html",
+      "relevance_score": 0.91,
+      "published_date": "2026-12-03"
+    },
+    {
+      "id": 14638,
+      "title": "DMK MP Kanimozhi’s Delhi Residence Put Under Tight Security After Vandalism | Congress | News18",
+      "summary": "• Security tightened outside DMK MP Kanimozhi Karunanidhi’s official residence in Delhi.\n• Indian Youth Congress workers allegedly vandalised the property and spray-painted the word “gaddar” (traitor) outside the entrance.\n• Incident followed the DMK’S decision to support the Delimitation Bills in the Lok Sabha, despite the Congress opposing the legislation.\n• Youth Congress workers targeted Kanimozhi over the party’s stand, triggering a fresh confrontation between the two former allies in the INDIA bloc.\n• -newsn18oc_indiaCNN-News18 is your trusted source for breaking news, updates, and in-depth analysis from around the world.\n• CNN-News18 is dedicated to bringing you the latest news, trends, and insights, helping you stay informed and up-to-date.",
+      "category": "Polity & Governance",
+      "source": "News18 - India",
+      "url": "https://www.news18.com/videos/breaking-news/dmk-mp-kanimozhi-s-delhi-residence-put-under-tight-security-after-vandalism-congress-news18-10450513.html",
+      "relevance_score": 0.91,
+      "published_date": "2026-12-03"
+    },
+    {
+      "id": 14671,
+      "title": "In Rajya Sabha vote, govt gets support of non-NDA parties on delimitation-linked bills",
+      "summary": "• In Lok Sabha, Naveen Patnaik, Ravi Agrawal, Shivraj Singh Chouhan among those who voted in favour of the bill.\n• The bill was passed by the Lok Sabha with the support of 11 of the 14 opposition parties.\n• The vote was boycotted by the BJP-led opposition.",
+      "category": "Polity & Governance",
+      "source": "Hindustan Times - India",
+      "url": "https://www.hindustantimes.com/india-news/in-rajya-sabha-vote-govt-gets-support-of-non-nda-parties-on-delimitation-linked-bill-101796294490441.html",
+      "relevance_score": 0.91,
+      "published_date": "2026-12-03"
+    },
+    {
+      "id": 14677,
+      "title": "Delimitation Bill Clears Parliament, Lok Sabha Seats May Rise To 850",
+      "summary": "• Lok Sabha seats may rise to 850 under the new bill, according to a report by the Indian Institute of Public Policy and Advocacy.\n• The report was published by the Centre for American Progress on Wednesday.\n• The bill was introduced by the Center for American progress and Policy, a think tank based in Washington, DC.",
+      "category": "Polity & Governance",
+      "source": "NDTV - India",
+      "url": "https://www.ndtv.com/india-news/delimitation-bill-rajya-sabha-delimitation-bill-clears-parliament-lok-sabha-seats-may-rise-to-850-12412003#publisher=newsstand",
+      "relevance_score": 0.91,
+      "published_date": "2026-12-03"
+    },
+    {
+      "id": 14697,
+      "title": "Delimitation Bill passed. The next steps before Lok Sabha gets bigger",
+      "summary": "• The next steps are to get the bill passed in the Lok Sabha and then in the Rajya Sabha.\n• The bill was passed by a voice vote in Lok Sabha on Tuesday.\n• The vote was in favour of the bill being passed by the House of Representatives.",
+      "category": "Polity & Governance",
+      "source": "India Today - India",
+      "url": "https://www.indiatoday.in/india/story/delimitation-bill-passed-parliament-what-next-women-reservation-lok-sabha-strength-3053102-2026-12-03?utm_source=rss",
       "relevance_score": 0.91,
       "published_date": "2026-12-03"
     },
@@ -411,32 +611,12 @@
       "published_date": "2026-12-03"
     },
     {
-      "id": 14640,
-      "title": "Delimitation Bill in Rajya Sabha: How the numbers are stacked up in Upper House of Parliament",
-      "summary": "• The Bill was passed by the Upper House in a voice vote.\n• The bill was introduced by the PM in the second week of the Budget Session of the Parliament.\n• It is the first bill to be passed by both Houses of Parliament at the same time.",
-      "category": "Polity & Governance",
-      "source": "The Hindu - National",
-      "url": "https://www.thehindu.com/news/national/delimitation-bill-rajya-sabha-numbers-in-upper-house-of-parliament-voting/article71768971.ece",
-      "relevance_score": 0.91,
-      "published_date": "2026-12-03"
-    },
-    {
       "id": 14713,
       "title": "The 'Balance-of-Power' Debate | 'Super Sized' Lok Sabha, But A Cap Of Rajya Sabha? | The Hard Facts",
       "summary": "• As Parliament debates a massive expansion of Lok Sabha seats, questions are emerging over the balance of power between the two Houses.\n• Rahul Shivshankar and the panel examine the proposed seat expansion, the future strength of the Rajya Sabha, and what a potential imbalance could mean for India's democracy.\n• What happens to the Rajya Sabha's role as a check on executive power?Watch The Balance-of-Power Debate on CNN-News18.",
       "category": "Polity & Governance",
       "source": "News18 - India",
       "url": "https://www.news18.com/videos/india/the-balance-of-power-debate-super-sized-lok-sabha-but-a-cap-of-rajya-sabha-the-hard-facts-10451930.html",
-      "relevance_score": 0.91,
-      "published_date": "2026-12-03"
-    },
-    {
-      "id": 14697,
-      "title": "Delimitation Bill passed. The next steps before Lok Sabha gets bigger",
-      "summary": "• The next steps are to get the bill passed in the Lok Sabha and then in the Rajya Sabha.\n• The bill was passed by a voice vote in Lok Sabha on Tuesday.\n• The vote was in favour of the bill being passed by the House of Representatives.",
-      "category": "Polity & Governance",
-      "source": "India Today - India",
-      "url": "https://www.indiatoday.in/india/story/delimitation-bill-passed-parliament-what-next-women-reservation-lok-sabha-strength-3053102-2026-12-03?utm_source=rss",
       "relevance_score": 0.91,
       "published_date": "2026-12-03"
     },
@@ -621,22 +801,22 @@
       "published_date": "2026-12-03"
     },
     {
-      "id": 14673,
-      "title": "Germany summons Russian ambassador after strike damages embassy in Kyiv",
-      "summary": "• Germany summons Russia's ambassador to Kyiv to explain damage caused by strike at its embassy in Ukraine.\n• Germany also summons Russian foreign minister and foreign minister of Ukraine to explain damages caused by the strike.\n• German foreign minister: \"This is a very serious incident and we are not going to let it go on for any longer\".",
-      "category": "International Relations",
-      "source": "Hindustan Times - World",
-      "url": "https://www.hindustantimes.com/world-news/germany-summons-russian-ambassador-after-strike-damages-embassy-in-kyiv-101796289886166.html",
-      "relevance_score": 0.8479,
-      "published_date": "2026-12-03"
-    },
-    {
       "id": 14658,
       "title": "ChatGPT Plus just got smarter as OpenAI rolls out always-on Dots agent in India",
       "summary": "• OpenAI is an artificial intelligence company based in San Francisco.\n• The company has been working with Google and Facebook to develop its Dots system.\n• It is the first of its kind in the world and has been dubbed OpenAI Dots.",
       "category": "Science & Technology",
       "source": "India Today - India",
       "url": "https://www.indiatoday.in/technology/news/story/chatgpt-plus-just-got-way-smarter-as-openai-rolls-out-always-on-dots-ai-agent-in-india-3052792-2026-12-03?utm_source=rss",
+      "relevance_score": 0.8479,
+      "published_date": "2026-12-03"
+    },
+    {
+      "id": 14673,
+      "title": "Germany summons Russian ambassador after strike damages embassy in Kyiv",
+      "summary": "• Germany summons Russia's ambassador to Kyiv to explain damage caused by strike at its embassy in Ukraine.\n• Germany also summons Russian foreign minister and foreign minister of Ukraine to explain damages caused by the strike.\n• German foreign minister: \"This is a very serious incident and we are not going to let it go on for any longer\".",
+      "category": "International Relations",
+      "source": "Hindustan Times - World",
+      "url": "https://www.hindustantimes.com/world-news/germany-summons-russian-ambassador-after-strike-damages-embassy-in-kyiv-101796289886166.html",
       "relevance_score": 0.8479,
       "published_date": "2026-12-03"
     },
@@ -751,22 +931,22 @@
       "published_date": "2026-12-03"
     },
     {
-      "id": 14661,
-      "title": "Rajya Sabha Vote Showdown: The Road From Delimitation Bill To Presidential Assent | News18",
-      "summary": "• President Obama will sign the bill into law if it is approved by the House of Representatives.\n• The bill is expected to be signed into law by President Obama on Friday.\n• The vote will take place in the second week of the month of November.",
-      "category": "Polity & Governance",
-      "source": "News18 - India",
-      "url": "https://www.news18.com/videos/breaking-news/rajya-sabha-vote-showdown-the-road-from-delimitation-bill-to-presidential-assent-news18-10450727.html",
-      "relevance_score": 0.8248,
-      "published_date": "2026-12-03"
-    },
-    {
       "id": 14679,
       "title": "India, US reiterate commitment to a balanced, mutually beneficial trade deal",
       "summary": "• India, U.S. agree to work together on a range of issues, including trade and investment.\n• To hold talks in New York next week on India-U.S., China-India trade deal, says India's foreign minister.\n• India's prime minister to travel to Washington next week for talks on trade, investment.",
       "category": "International Relations",
       "source": "LiveMint - News",
       "url": "https://www.livemint.com/news/india/india-us-reiterate-commitment-to-a-balanced-mutually-beneficial-trade-deal-11796283411323.html",
+      "relevance_score": 0.8248,
+      "published_date": "2026-12-03"
+    },
+    {
+      "id": 14661,
+      "title": "Rajya Sabha Vote Showdown: The Road From Delimitation Bill To Presidential Assent | News18",
+      "summary": "• President Obama will sign the bill into law if it is approved by the House of Representatives.\n• The bill is expected to be signed into law by President Obama on Friday.\n• The vote will take place in the second week of the month of November.",
+      "category": "Polity & Governance",
+      "source": "News18 - India",
+      "url": "https://www.news18.com/videos/breaking-news/rajya-sabha-vote-showdown-the-road-from-delimitation-bill-to-presidential-assent-news18-10450727.html",
       "relevance_score": 0.8248,
       "published_date": "2026-12-03"
     },
@@ -901,22 +1081,32 @@
       "published_date": "2026-12-02"
     },
     {
+      "id": 14552,
+      "title": "Delimitation Bill: How NDA Got The Numbers, Why INDIA Bloc Cracked | DMK | NCP(SP) | News18",
+      "summary": "• The passage of the Constitution (132nd Amendment) Bill, 2026, with 363 votes in favour and 166 against marks a dramatic shift from the April vote, when the earlier proposal was defeated.\n• The revised bill secured support from parties outside the NDA, including the DMK and NCP (SP), while reports of cross-voting and the absence of several Opposition MPs further altered the arithmetic.\n• TMC, RJD and AAP MPs were among those reported to have broken ranks.\n• -newsn18oc_india CNN-News18 is your trusted source for breaking news, updates, and in-depth analysis from around the world.\n• CNN-News18 is dedicated to bringing you the latest news, trends, and insights, helping you stay informed and up-to-date.\n• Follow Every Breaking Story LIVE 🔴Watch News18 LIVE 24x7: https://youtube.com/live/rfDx1HMvXbQFollow us on Google: news18.co/cn18gFollow CNN News18 on X: https://x.com/CNNnews18Follow CNN News18 on Instagram: https://www.instagram.com/cnnnews18/Follow CNN News18 on Facebook: facebook.com/cnnnews18….",
+      "category": "Polity & Governance",
+      "source": "News18 - India",
+      "url": "https://www.news18.com/videos/breaking-news/delimitation-bill-how-nda-got-the-numbers-why-india-bloc-cracked-dmk-ncp-sp-news18-10449088.html",
+      "relevance_score": 0.95,
+      "published_date": "2026-12-02"
+    },
+    {
+      "id": 14599,
+      "title": "Rahul Gandhi’s Leadership Under Fire As INDIA Bloc Faces Fresh Cracks | NCP(SP) | DMK | News18",
+      "summary": "• Tensions with key regional partners, including the DMK, NCP (Sharad Pawar) and Samajwadi Party, came into the open during the Parliament debate on the revised delimitation legislation.\n• The disagreement triggered sharp exchanges between Rahul Gandhi, Supriya Sule and DMK leaders.\n• The Lok Sabha ultimately passed the Constitution (132nd Amendment) Bill with 363 votes in favour and 166 against.\n• N18oc_breaking-newsn18oc_india CNN-News18 is your trusted source for breaking news, updates, and in-depth analysis from around the world.\n• CNN-News18 is dedicated to bringing you the latest news, trends, and insights, helping you stay informed and up-to-date.\n• Follow Every Breaking Story LIVE 🔴Watch News18 LIVE 24x7: https://youtube.com/live/rfDx1HMvXbQFollow us on Google: news18.co/cn18gFollow CNN News18 on X: https://x.com/CNNnews18Follow CNN News18 on Instagram: https://www.instagram.com/cnnnews18/Follow CNN News18 on Facebook: facebook.com/cnnnews18….",
+      "category": "Polity & Governance",
+      "source": "News18 - India",
+      "url": "https://www.news18.com/videos/breaking-news/rahul-gandhi-s-leadership-under-fire-as-india-bloc-faces-fresh-cracks-ncp-sp-dmk-news18-10449534.html",
+      "relevance_score": 0.95,
+      "published_date": "2026-12-02"
+    },
+    {
       "id": 14598,
       "title": "Congress Meets Lok Sabha Speaker Over Delimitation Vote: Who Cross-Voted? | Rahul Gandhi | News18",
       "summary": "• Congress leaders have met Lok Sabha Speaker Om Birla, seeking the detailed voting record.\n• Constitution (132nd Amendment) Bill was passed in the Lok Sabha with 363 votes in favour, 166 against and one abstention.\n• Reports identify MPs from parties including Trinamool Congress, RJD and AAP among those who allegedly voted in favour despite their parties opposing the legislation.\n• Some of the claims have been disputed by the MPs concerned.\n• N18oc_breaking-newsn18oc_indiaCNN-News18 is your trusted source for breaking news, updates, and in-depth analysis from around the world.\n• CNN-News18 is dedicated to bringing you the latest news, trends, and insights, helping you stay informed and up-to-date.",
       "category": "Polity & Governance",
       "source": "News18 - India",
       "url": "https://www.news18.com/videos/breaking-news/congress-meets-lok-sabha-speaker-over-delimitation-vote-who-cross-voted-rahul-gandhi-news18-10449608.html",
-      "relevance_score": 0.95,
-      "published_date": "2026-12-02"
-    },
-    {
-      "id": 14580,
-      "title": "Congress Backed Sharad Pawar, But Supriya Sule Hits Back In Parliament | NCP(SP) | News18",
-      "summary": "• Congress and the Sharad Pawar-led NCP (SP) have shared a long political history.\n• Supriya Sule's sharp remarks in the Lok Sabha have brought fresh attention to tensions between the two parties.\n• Sule has publicly questioned Congress’s treatment of her father and her family.\n• She also questioned Congress's criticism of her party's decision to support the government's bills.\n• -newsn18oc_india CNN-News18 is your trusted source for breaking news, updates, and in-depth analysis from around the world.\n• While Congress has extended political support to the Pawar family, including backing Sharad Pawar’s Rajya Sabha entry, Sule has publicly questioned Congress’s treatment of her father and her family.During the debate on the delimitation-linked legislation, Sule reminded Congress that Sharad Pawar….",
-      "category": "Polity & Governance",
-      "source": "News18 - India",
-      "url": "https://www.news18.com/videos/breaking-news/congress-backed-sharad-pawar-but-supriya-sule-hits-back-in-parliament-ncp-sp-news18-10449110.html",
       "relevance_score": 0.95,
       "published_date": "2026-12-02"
     },
@@ -941,32 +1131,22 @@
       "published_date": "2026-12-02"
     },
     {
-      "id": 14552,
-      "title": "Delimitation Bill: How NDA Got The Numbers, Why INDIA Bloc Cracked | DMK | NCP(SP) | News18",
-      "summary": "• The passage of the Constitution (132nd Amendment) Bill, 2026, with 363 votes in favour and 166 against marks a dramatic shift from the April vote, when the earlier proposal was defeated.\n• The revised bill secured support from parties outside the NDA, including the DMK and NCP (SP), while reports of cross-voting and the absence of several Opposition MPs further altered the arithmetic.\n• TMC, RJD and AAP MPs were among those reported to have broken ranks.\n• -newsn18oc_india CNN-News18 is your trusted source for breaking news, updates, and in-depth analysis from around the world.\n• CNN-News18 is dedicated to bringing you the latest news, trends, and insights, helping you stay informed and up-to-date.\n• Follow Every Breaking Story LIVE 🔴Watch News18 LIVE 24x7: https://youtube.com/live/rfDx1HMvXbQFollow us on Google: news18.co/cn18gFollow CNN News18 on X: https://x.com/CNNnews18Follow CNN News18 on Instagram: https://www.instagram.com/cnnnews18/Follow CNN News18 on Facebook: facebook.com/cnnnews18….",
-      "category": "Polity & Governance",
-      "source": "News18 - India",
-      "url": "https://www.news18.com/videos/breaking-news/delimitation-bill-how-nda-got-the-numbers-why-india-bloc-cracked-dmk-ncp-sp-news18-10449088.html",
-      "relevance_score": 0.95,
-      "published_date": "2026-12-02"
-    },
-    {
-      "id": 14599,
-      "title": "Rahul Gandhi’s Leadership Under Fire As INDIA Bloc Faces Fresh Cracks | NCP(SP) | DMK | News18",
-      "summary": "• Tensions with key regional partners, including the DMK, NCP (Sharad Pawar) and Samajwadi Party, came into the open during the Parliament debate on the revised delimitation legislation.\n• The disagreement triggered sharp exchanges between Rahul Gandhi, Supriya Sule and DMK leaders.\n• The Lok Sabha ultimately passed the Constitution (132nd Amendment) Bill with 363 votes in favour and 166 against.\n• N18oc_breaking-newsn18oc_india CNN-News18 is your trusted source for breaking news, updates, and in-depth analysis from around the world.\n• CNN-News18 is dedicated to bringing you the latest news, trends, and insights, helping you stay informed and up-to-date.\n• Follow Every Breaking Story LIVE 🔴Watch News18 LIVE 24x7: https://youtube.com/live/rfDx1HMvXbQFollow us on Google: news18.co/cn18gFollow CNN News18 on X: https://x.com/CNNnews18Follow CNN News18 on Instagram: https://www.instagram.com/cnnnews18/Follow CNN News18 on Facebook: facebook.com/cnnnews18….",
-      "category": "Polity & Governance",
-      "source": "News18 - India",
-      "url": "https://www.news18.com/videos/breaking-news/rahul-gandhi-s-leadership-under-fire-as-india-bloc-faces-fresh-cracks-ncp-sp-dmk-news18-10449534.html",
-      "relevance_score": 0.95,
-      "published_date": "2026-12-02"
-    },
-    {
       "id": 14579,
       "title": "33% Women’s Reservation: Modi Government Confident Ahead Of Rajya Sabha Vote | NDA | News18",
       "summary": "• The government says it has the numbers to secure passage of the women’s reservation legislation in the Rajya Sabha.\n• The Constitution (132nd Amendment) Bill cleared the Lok Sabha with a two-thirds majority.\n• The Bill received 363 votes in favour and 166 against, with one MP abstaining.\n• The government is now looking to clear the next parliamentary hurdle as it pushes for 33% reservation for women.\n• -newsn18oc_india CNN-News18 is your trusted source for breaking news, updates, and in-depth analysis from around the world.\n• CNN-News18 is dedicated to bringing you the latest news, trends, and insights, helping you stay informed and up-to-date.",
       "category": "Polity & Governance",
       "source": "News18 - India",
       "url": "https://www.news18.com/videos/breaking-news/33-women-s-reservation-modi-government-confident-ahead-of-rajya-sabha-vote-nda-news18-10449241.html",
+      "relevance_score": 0.95,
+      "published_date": "2026-12-02"
+    },
+    {
+      "id": 14580,
+      "title": "Congress Backed Sharad Pawar, But Supriya Sule Hits Back In Parliament | NCP(SP) | News18",
+      "summary": "• Congress and the Sharad Pawar-led NCP (SP) have shared a long political history.\n• Supriya Sule's sharp remarks in the Lok Sabha have brought fresh attention to tensions between the two parties.\n• Sule has publicly questioned Congress’s treatment of her father and her family.\n• She also questioned Congress's criticism of her party's decision to support the government's bills.\n• -newsn18oc_india CNN-News18 is your trusted source for breaking news, updates, and in-depth analysis from around the world.\n• While Congress has extended political support to the Pawar family, including backing Sharad Pawar’s Rajya Sabha entry, Sule has publicly questioned Congress’s treatment of her father and her family.During the debate on the delimitation-linked legislation, Sule reminded Congress that Sharad Pawar….",
+      "category": "Polity & Governance",
+      "source": "News18 - India",
+      "url": "https://www.news18.com/videos/breaking-news/congress-backed-sharad-pawar-but-supriya-sule-hits-back-in-parliament-ncp-sp-news18-10449110.html",
       "relevance_score": 0.95,
       "published_date": "2026-12-02"
     },
@@ -1001,42 +1181,12 @@
       "published_date": "2026-12-02"
     },
     {
-      "id": 14608,
-      "title": "Exclusive: CNN-News18 Accesses List Of 9 MPs Who Allegedly Cross-Voted In Lok Sabha | News18",
-      "summary": "• Nine MPs reportedly voted against their respective party lines, helping the government secure the crucial two-thirds majority.\n• The alleged cross-voters include MPs from Opposition parties, with some having publicly denied the allegations.\n• The controversy has intensified the divisions within the INDIA bloc, raising questions over Opposition unity.\n• Watch this exclusive report by CNN-News18 to find out who are the nine MPs named in the allegedCross-voting list.\n• N18oc_indian18oc_breaking-newsn18oc_politicsCNN-News18 is your trusted source for breaking news, updates, and in-depth analysis from around the world.\n• CNN-News18 is dedicated to bringing you the latest news, trends, and insights, helping you stay informed and up-to-date.",
-      "category": "Polity & Governance",
-      "source": "News18 - India",
-      "url": "https://www.news18.com/videos/india/exclusive-cnn-news18-accesses-list-of-9-mps-who-allegedly-cross-voted-in-lok-sabha-news18-10449991.html",
-      "relevance_score": 0.94,
-      "published_date": "2026-12-02"
-    },
-    {
-      "id": 14593,
-      "title": "Delimitation Showdown: Mallikarjun Kharge Challenges Modi Government Over 850 Seats | News18",
-      "summary": "• Mallikarjun Kharge questions the government’s proposed expansion of the Lok Sabha to a maximum of 850 seats.\n• He raised concerns about the proposed delimitation exercise, drawing comparisons with the processes carried out in Jammu and Kashmir and Assam.\n• CNN-News18 is your trusted source for breaking news, updates, and in-depth analysis from around the world.\n• Subscribe Now and join our community of informed and engaged viewers.\n• The political battle over delimitation and women’s reservation has intensified in the Rajya Sabha, with Leader of Opposition Mallikarjun Kharge questioning the government’s proposed expansion of the Lok Sabha to a maximum of 850 seats.Speaking during the debate on December 2, Kharge argued that the….\n• CNN-News18 is dedicated to bringing you the latest news, trends, and insights, helping you stay informed and up-to-date.",
-      "category": "Polity & Governance",
-      "source": "News18 - India",
-      "url": "https://www.news18.com/videos/breaking-news/delimitation-showdown-mallikarjun-kharge-challenges-modi-government-over-850-seats-news18-10449802.html",
-      "relevance_score": 0.94,
-      "published_date": "2026-12-02"
-    },
-    {
       "id": 14595,
       "title": "Delimitation Bill Debate: '4 Letters To PM Modi' |  Kharge, Amit Shah & Rijiju Clash In Rajya Sabha",
       "summary": "• The Delimitation debate witnesses a sharp exchange in the Rajya Sabha.\n• Congress president Mallikarjun Kharge questions the Centre and says he has written four letters to Prime Minister Narendra Modi since April.\n• Amit Shah responds point-by-point, while Parliamentary Affairs Minister Kiren Rijiju asks the Leader of Opposition to stick to the Bill and not mislead the House.\n• CNN-News18 is dedicated to bringing you the latest news, trends, and insights, helping you stay informed and up-to-date.\n• Follow Every Breaking Story LIVE 🔴Watch News18 LIVE 24x7: https://youtube.com/live/rfDx1HMvXbQFollow us on Google: news18.co/cn18gFollow CNN News18 on X: https://x.com/CNNnews18Follow CNN News18 on Instagram: https://www.instagram.com/cnnnews18/Follow CNN News18 on Facebook: facebook.com/cnnnews18….\n• Subscribe Now and join our community of informed and engaged viewers.",
       "category": "Polity & Governance",
       "source": "News18 - India",
       "url": "https://www.news18.com/videos/breaking/delimitation-bill-debate-4-letters-to-pm-modi-kharge-amit-shah-rijiju-clash-in-rajya-sabha-10449747.html",
-      "relevance_score": 0.94,
-      "published_date": "2026-12-02"
-    },
-    {
-      "id": 14621,
-      "title": "Fadnavis Opens NDA Doors To Sharad Pawar's NCP After Delimitation Support | Will Pawar Switch Sides?",
-      "summary": "• Sharad Pawar's NCP (SP) has backed the Delimitation Bill in Parliament.\n• Maharashtra Chief Minister Devendra Fadnavis has opened the doors of the BJP-led NDA to Sharad's faction.\n• The move has triggered fresh speculation over Sharad pawar's political future.\n• Congress has accused the NCP of betraying the Maha Vikas Aghadi.\n• Maharashtra Chief Minister Devendra Fadnavis has opened the doors of the BJP-led NDA to Sharad Pawar's faction after it backed the Delimitation Bill in Parliament.Fadnavis said the NDA would welcome the NCP (SP) if it decided to join the alliance, while clarifying that no discussions on a future….\n• N18oc_indian18oc_politicsn18oc_breaking-news News18 Mobile App - https://onelink.to/desc-youtubeCNN-News18 is your trusted source for breaking news, updates, and in-depth analysis from around the world.",
-      "category": "Polity & Governance",
-      "source": "News18 - India",
-      "url": "https://www.news18.com/videos/india/fadnavis-opens-nda-doors-to-sharad-pawar-s-ncp-after-delimitation-support-will-pawar-switch-sides-10450435.html",
       "relevance_score": 0.94,
       "published_date": "2026-12-02"
     },
@@ -1051,12 +1201,42 @@
       "published_date": "2026-12-02"
     },
     {
+      "id": 14608,
+      "title": "Exclusive: CNN-News18 Accesses List Of 9 MPs Who Allegedly Cross-Voted In Lok Sabha | News18",
+      "summary": "• Nine MPs reportedly voted against their respective party lines, helping the government secure the crucial two-thirds majority.\n• The alleged cross-voters include MPs from Opposition parties, with some having publicly denied the allegations.\n• The controversy has intensified the divisions within the INDIA bloc, raising questions over Opposition unity.\n• Watch this exclusive report by CNN-News18 to find out who are the nine MPs named in the allegedCross-voting list.\n• N18oc_indian18oc_breaking-newsn18oc_politicsCNN-News18 is your trusted source for breaking news, updates, and in-depth analysis from around the world.\n• CNN-News18 is dedicated to bringing you the latest news, trends, and insights, helping you stay informed and up-to-date.",
+      "category": "Polity & Governance",
+      "source": "News18 - India",
+      "url": "https://www.news18.com/videos/india/exclusive-cnn-news18-accesses-list-of-9-mps-who-allegedly-cross-voted-in-lok-sabha-news18-10449991.html",
+      "relevance_score": 0.94,
+      "published_date": "2026-12-02"
+    },
+    {
+      "id": 14621,
+      "title": "Fadnavis Opens NDA Doors To Sharad Pawar's NCP After Delimitation Support | Will Pawar Switch Sides?",
+      "summary": "• Sharad Pawar's NCP (SP) has backed the Delimitation Bill in Parliament.\n• Maharashtra Chief Minister Devendra Fadnavis has opened the doors of the BJP-led NDA to Sharad's faction.\n• The move has triggered fresh speculation over Sharad pawar's political future.\n• Congress has accused the NCP of betraying the Maha Vikas Aghadi.\n• Maharashtra Chief Minister Devendra Fadnavis has opened the doors of the BJP-led NDA to Sharad Pawar's faction after it backed the Delimitation Bill in Parliament.Fadnavis said the NDA would welcome the NCP (SP) if it decided to join the alliance, while clarifying that no discussions on a future….\n• N18oc_indian18oc_politicsn18oc_breaking-news News18 Mobile App - https://onelink.to/desc-youtubeCNN-News18 is your trusted source for breaking news, updates, and in-depth analysis from around the world.",
+      "category": "Polity & Governance",
+      "source": "News18 - India",
+      "url": "https://www.news18.com/videos/india/fadnavis-opens-nda-doors-to-sharad-pawar-s-ncp-after-delimitation-support-will-pawar-switch-sides-10450435.html",
+      "relevance_score": 0.94,
+      "published_date": "2026-12-02"
+    },
+    {
       "id": 14556,
       "title": "Special Parliament session on delimitation: Rajya Sabha adjourns till 2 p.m.; 16 hours allocated for discussion on bills",
       "summary": "• 16 hours allocated for discussion on bills; 16 hours for debate on bills.\n• Special session to be followed by regular session of the House of Commons and House of Lords on Thursday.\n• The session will be called by Speaker John Bercow, who will be accompanied by Deputy Speaker Y.A.",
       "category": "Polity & Governance",
       "source": "The Hindu - National",
       "url": "https://www.thehindu.com/news/national/delimitation-bills-special-session-parliament-rajya-sabha-proceedings-december-2-2026/article71768079.ece",
+      "relevance_score": 0.94,
+      "published_date": "2026-12-02"
+    },
+    {
+      "id": 14593,
+      "title": "Delimitation Showdown: Mallikarjun Kharge Challenges Modi Government Over 850 Seats | News18",
+      "summary": "• Mallikarjun Kharge questions the government’s proposed expansion of the Lok Sabha to a maximum of 850 seats.\n• He raised concerns about the proposed delimitation exercise, drawing comparisons with the processes carried out in Jammu and Kashmir and Assam.\n• CNN-News18 is your trusted source for breaking news, updates, and in-depth analysis from around the world.\n• Subscribe Now and join our community of informed and engaged viewers.\n• The political battle over delimitation and women’s reservation has intensified in the Rajya Sabha, with Leader of Opposition Mallikarjun Kharge questioning the government’s proposed expansion of the Lok Sabha to a maximum of 850 seats.Speaking during the debate on December 2, Kharge argued that the….\n• CNN-News18 is dedicated to bringing you the latest news, trends, and insights, helping you stay informed and up-to-date.",
+      "category": "Polity & Governance",
+      "source": "News18 - India",
+      "url": "https://www.news18.com/videos/breaking-news/delimitation-showdown-mallikarjun-kharge-challenges-modi-government-over-850-seats-news18-10449802.html",
       "relevance_score": 0.94,
       "published_date": "2026-12-02"
     },
@@ -1091,12 +1271,12 @@
       "published_date": "2026-12-02"
     },
     {
-      "id": 14591,
-      "title": "Youth Congress Protest Outside  DMK MP Kanimozhi’s Residence Over Delimitation Stand | News18",
-      "summary": "• The political fallout of the Delimitation Bill has spilled onto the streets of Tamil Nadu.\n• Youth Congress workers protested against the DMK’s decision to support the revised legislation.\n• The demonstrations have intensified tensions between the two parties, once key allies in the Opposition alliance.\n• DMK MP Kanimozhi has come under attack from the Congress youth wing, which has branded her a “traitor” in posters circulated on social media.\n• The Indian Youth Congress also targeted other Opposition leaders who backed the Bill, including NCP (SP) MP Supriya Sule.\n• -newsn18oc_india CNN-News18 is your trusted source for breaking news, updates, and in-depth analysis from around the world.",
+      "id": 14596,
+      "title": "Delimitation Bill In Rajya Sabha: 'Our Govt Empowered Women', Meghwal Appeals For Positive Approach",
+      "summary": "• The Delimitation Bill debate begins in the Rajya Sabha.\n• Law Minister Arjun Ram Meghwal makes a strong pitch for the Nari Shakti Bill.\n• Finance Minister Nirmala Sitharaman and Congress president Mallikarjun Kharge are expected to speak.\n• Sources indicate that Prime Minister Narendra Modi may address the Upper House this evening.\n• CNN-News18 brings you the latest developments and political reactions.\n• CNN-News18 is dedicated to bringing you the latest news, trends, and insights, helping you stay informed and up-to-date.",
       "category": "Polity & Governance",
       "source": "News18 - India",
-      "url": "https://www.news18.com/videos/breaking-news/youth-congress-protest-outside-dmk-mp-kanimozhi-s-residence-over-delimitation-stand-news18-10449873.html",
+      "url": "https://www.news18.com/videos/breaking/delimitation-bill-in-rajya-sabha-our-govt-empowered-women-meghwal-appeals-for-positive-approach-10449692.html",
       "relevance_score": 0.91,
       "published_date": "2026-12-02"
     },
@@ -1121,46 +1301,6 @@
       "published_date": "2026-12-02"
     },
     {
-      "id": 14615,
-      "title": "After Lok Sabha win, NDA seeks crucial majority in Rajya Sabha for delimitation bills",
-      "summary": "• NDA has a majority in both the Lok Sabha and the Upper House of the Parliament.\n• It is expected to win a majority of more than 50 per cent in the upcoming elections.\n• The party has been in power in both Houses of Parliament since the 2014 general election.\n• It won a clear majority in Lok Sabha in the general election, which was held on May 8.",
-      "category": "Polity & Governance",
-      "source": "Hindustan Times - India",
-      "url": "https://www.hindustantimes.com/india-news/after-lok-sabha-win-nda-seeks-crucial-majority-in-rajya-sabha-for-delimitation-bills-101796231435489.html",
-      "relevance_score": 0.91,
-      "published_date": "2026-12-02"
-    },
-    {
-      "id": 14603,
-      "title": "Misha Bharti among MPs who cross-voted on delimitation bill in Lok Sabha",
-      "summary": "• She was part of a group of six MPs who voted against the bill in the House.\n• The bill was passed by the Lok Sabha with a majority of 48 votes.\n• It was introduced by the government of Prime Minister Narendra Modi in the last session of Parliament.\n• It is now being debated in the Rajya Sabha.",
-      "category": "Polity & Governance",
-      "source": "Hindustan Times - India",
-      "url": "https://www.hindustantimes.com/india-news/misa-bharti-among-mps-who-cross-voted-on-delimitation-bill-full-list-misha-bharti-101796209733482.html",
-      "relevance_score": 0.91,
-      "published_date": "2026-12-02"
-    },
-    {
-      "id": 14600,
-      "title": "BJD to back women's quota, delimitation bills in Rajya Sabha, says it doesn't imply supporting BJP",
-      "summary": "• BJD to back women's quota, delimitation bills in Rajya Sabha.\n• BJD has been in power in Bihar since 2002.\n• It has been ruled by the Naveen Patnaik-led JD(U) government since 2004.\n• The BJD-JD(I) alliance has been at the centre of Bihar's political crisis.",
-      "category": "Polity & Governance",
-      "source": "The Hindu - National",
-      "url": "https://www.thehindu.com/news/national/odisha/bjd-to-back-womens-quota-delimitation-bills-in-rajya-sabha-says-it-doesnt-imply-supporting-bjp/article71769220.ece",
-      "relevance_score": 0.91,
-      "published_date": "2026-12-02"
-    },
-    {
-      "id": 14597,
-      "title": "Delimitation Bill: DMK MP Kanimozhi On Tamil Nadu’s Demands And Women’s Reservation | News18",
-      "summary": "• DMK MP Kanimozhi explains that the party's decision was based on changes made to the legislation and the government's response to Tamil Nadu's concerns.\n• The DMK had sought to retain the 1971 Census as the population base, extend the freeze on seat allocation for another 25 years and ensure a uniform 50 per cent increase in seats for every state.\n• The party had also insisted that Tamil Nadu’s share of Lok Sabha representation should not fall below 7.18 per cent.\n• N18oc_breaking-newsn18oc_indiaCNN-News18 is your trusted source for breaking news, updates, and in-depth analysis from around the world.\n• CNN-News18 is dedicated to bringing you the latest news, trends, and insights, helping you stay informed and up-to-date.\n• Follow Every Breaking Story LIVE 🔴Watch News18 LIVE 24x7: https://youtube.com/live/rfDx1HMvXbQFollow us on Google: news18.co/cn18gFollow CNN News18 on X: https://x.com/CNNnews18Follow CNN News18 on Instagram: https://www.instagram.com/cnnnews18/Follow CNN News18 on Facebook: facebook.com/cnnnews18….",
-      "category": "Polity & Governance",
-      "source": "News18 - India",
-      "url": "https://www.news18.com/videos/breaking-news/delimitation-bill-dmk-mp-kanimozhi-on-tamil-nadu-s-demands-and-women-s-reservation-news18-10449612.html",
-      "relevance_score": 0.91,
-      "published_date": "2026-12-02"
-    },
-    {
       "id": 14584,
       "title": "After Lok Sabha passage, Delimitation Bill heads to Rajya Sabha",
       "summary": "• Bill was passed in Lok Sabha on Thursday.\n• It was introduced by President Barack Obama in 2009.\n• It is expected to be introduced in the Senate later this year.\n• The bill was passed by the Senate in 2009, and passed in the House in 2010.",
@@ -1171,12 +1311,12 @@
       "published_date": "2026-12-02"
     },
     {
-      "id": 14596,
-      "title": "Delimitation Bill In Rajya Sabha: 'Our Govt Empowered Women', Meghwal Appeals For Positive Approach",
-      "summary": "• The Delimitation Bill debate begins in the Rajya Sabha.\n• Law Minister Arjun Ram Meghwal makes a strong pitch for the Nari Shakti Bill.\n• Finance Minister Nirmala Sitharaman and Congress president Mallikarjun Kharge are expected to speak.\n• Sources indicate that Prime Minister Narendra Modi may address the Upper House this evening.\n• CNN-News18 brings you the latest developments and political reactions.\n• CNN-News18 is dedicated to bringing you the latest news, trends, and insights, helping you stay informed and up-to-date.",
+      "id": 14615,
+      "title": "After Lok Sabha win, NDA seeks crucial majority in Rajya Sabha for delimitation bills",
+      "summary": "• NDA has a majority in both the Lok Sabha and the Upper House of the Parliament.\n• It is expected to win a majority of more than 50 per cent in the upcoming elections.\n• The party has been in power in both Houses of Parliament since the 2014 general election.\n• It won a clear majority in Lok Sabha in the general election, which was held on May 8.",
       "category": "Polity & Governance",
-      "source": "News18 - India",
-      "url": "https://www.news18.com/videos/breaking/delimitation-bill-in-rajya-sabha-our-govt-empowered-women-meghwal-appeals-for-positive-approach-10449692.html",
+      "source": "Hindustan Times - India",
+      "url": "https://www.hindustantimes.com/india-news/after-lok-sabha-win-nda-seeks-crucial-majority-in-rajya-sabha-for-delimitation-bills-101796231435489.html",
       "relevance_score": 0.91,
       "published_date": "2026-12-02"
     },
@@ -1191,12 +1331,52 @@
       "published_date": "2026-12-02"
     },
     {
+      "id": 14591,
+      "title": "Youth Congress Protest Outside  DMK MP Kanimozhi’s Residence Over Delimitation Stand | News18",
+      "summary": "• The political fallout of the Delimitation Bill has spilled onto the streets of Tamil Nadu.\n• Youth Congress workers protested against the DMK’s decision to support the revised legislation.\n• The demonstrations have intensified tensions between the two parties, once key allies in the Opposition alliance.\n• DMK MP Kanimozhi has come under attack from the Congress youth wing, which has branded her a “traitor” in posters circulated on social media.\n• The Indian Youth Congress also targeted other Opposition leaders who backed the Bill, including NCP (SP) MP Supriya Sule.\n• -newsn18oc_india CNN-News18 is your trusted source for breaking news, updates, and in-depth analysis from around the world.",
+      "category": "Polity & Governance",
+      "source": "News18 - India",
+      "url": "https://www.news18.com/videos/breaking-news/youth-congress-protest-outside-dmk-mp-kanimozhi-s-residence-over-delimitation-stand-news18-10449873.html",
+      "relevance_score": 0.91,
+      "published_date": "2026-12-02"
+    },
+    {
       "id": 14592,
       "title": "Home Minister Amit Shah’s Electoral Jibe At Congress Sparks Political Clash | BJP | News18",
       "summary": "• Union Home Minister Amit Shah takes a swipe at Congress president Mallikarjun Kharge.\n• Shah questions the party’s ambition to lead the country and become the Prime Minister.\n• CNN-News18 is dedicated to bringing you the latest news, trends, and insights, helping you stay informed and up-to-date.\n• Subscribe Now and join our community of informed and engaged viewers.\n• -newsn18oc_india CNN-News18 is your trusted source for breaking news, updates, and in-depth analysis from around the world.\n• Follow Every Breaking Story LIVE 🔴Watch News18 LIVE 24x7: https://youtube.com/live/rfDx1HMvXbQFollow us on Google: news18.co/cn18gFollow CNN News18 on X: https://x.com/CNNnews18Follow CNN News18 on Instagram: https://www.instagram.com/cnnnews18/Follow CNN News18 on Facebook: facebook.com/cnnnews18….",
       "category": "Polity & Governance",
       "source": "News18 - India",
       "url": "https://www.news18.com/videos/breaking-news/home-minister-amit-shah-s-electoral-jibe-at-congress-sparks-political-clash-bjp-news18-10449856.html",
+      "relevance_score": 0.91,
+      "published_date": "2026-12-02"
+    },
+    {
+      "id": 14597,
+      "title": "Delimitation Bill: DMK MP Kanimozhi On Tamil Nadu’s Demands And Women’s Reservation | News18",
+      "summary": "• DMK MP Kanimozhi explains that the party's decision was based on changes made to the legislation and the government's response to Tamil Nadu's concerns.\n• The DMK had sought to retain the 1971 Census as the population base, extend the freeze on seat allocation for another 25 years and ensure a uniform 50 per cent increase in seats for every state.\n• The party had also insisted that Tamil Nadu’s share of Lok Sabha representation should not fall below 7.18 per cent.\n• N18oc_breaking-newsn18oc_indiaCNN-News18 is your trusted source for breaking news, updates, and in-depth analysis from around the world.\n• CNN-News18 is dedicated to bringing you the latest news, trends, and insights, helping you stay informed and up-to-date.\n• Follow Every Breaking Story LIVE 🔴Watch News18 LIVE 24x7: https://youtube.com/live/rfDx1HMvXbQFollow us on Google: news18.co/cn18gFollow CNN News18 on X: https://x.com/CNNnews18Follow CNN News18 on Instagram: https://www.instagram.com/cnnnews18/Follow CNN News18 on Facebook: facebook.com/cnnnews18….",
+      "category": "Polity & Governance",
+      "source": "News18 - India",
+      "url": "https://www.news18.com/videos/breaking-news/delimitation-bill-dmk-mp-kanimozhi-on-tamil-nadu-s-demands-and-women-s-reservation-news18-10449612.html",
+      "relevance_score": 0.91,
+      "published_date": "2026-12-02"
+    },
+    {
+      "id": 14600,
+      "title": "BJD to back women's quota, delimitation bills in Rajya Sabha, says it doesn't imply supporting BJP",
+      "summary": "• BJD to back women's quota, delimitation bills in Rajya Sabha.\n• BJD has been in power in Bihar since 2002.\n• It has been ruled by the Naveen Patnaik-led JD(U) government since 2004.\n• The BJD-JD(I) alliance has been at the centre of Bihar's political crisis.",
+      "category": "Polity & Governance",
+      "source": "The Hindu - National",
+      "url": "https://www.thehindu.com/news/national/odisha/bjd-to-back-womens-quota-delimitation-bills-in-rajya-sabha-says-it-doesnt-imply-supporting-bjp/article71769220.ece",
+      "relevance_score": 0.91,
+      "published_date": "2026-12-02"
+    },
+    {
+      "id": 14603,
+      "title": "Misha Bharti among MPs who cross-voted on delimitation bill in Lok Sabha",
+      "summary": "• She was part of a group of six MPs who voted against the bill in the House.\n• The bill was passed by the Lok Sabha with a majority of 48 votes.\n• It was introduced by the government of Prime Minister Narendra Modi in the last session of Parliament.\n• It is now being debated in the Rajya Sabha.",
+      "category": "Polity & Governance",
+      "source": "Hindustan Times - India",
+      "url": "https://www.hindustantimes.com/india-news/misa-bharti-among-mps-who-cross-voted-on-delimitation-bill-full-list-misha-bharti-101796209733482.html",
       "relevance_score": 0.91,
       "published_date": "2026-12-02"
     },
@@ -19819,188 +19999,8 @@
       "url": "https://www.thehindu.com/business/Economy/union-cabinet-approves-10000-cr-sme-growth-fund-to-boost-manufacturing/article71551392.ece",
       "relevance_score": 0.8627,
       "published_date": "2026-10-06"
-    },
-    {
-      "id": 11881,
-      "title": "Kurnool to clean up legacy waste with ISWM, Waste-to-Energy plants",
-      "summary": "• Kurnool will be the first Indian city to use the new plants to remove legacy waste from the city's waste stream.\n• The plants will also be used to produce electricity and other energy-efficient products.\n• The project will cost an estimated $1.5 billion a year to run and is expected to be completed by 2020.",
-      "category": "Science & Technology",
-      "source": "The Hindu - National",
-      "url": "https://www.thehindu.com/news/national/andhra-pradesh/kurnool-to-clean-up-legacy-waste-with-iswm-waste-to-energy-plants/article71552405.ece",
-      "relevance_score": 0.8623,
-      "published_date": "2026-10-06"
-    },
-    {
-      "id": 11848,
-      "title": "BWF World Junior Team Championships 2026: All you need to know",
-      "summary": "• World Junior Championships will be held in Rio de Janeiro, Brazil, in 2026.\n• The event will be the first of its kind in the history of the event.\n• The tournament will take place between July 25 and August 6, 2026 at the Maracana Stadium in Rio.\n• It will be hosted by Brazil and hosted by the United States.",
-      "category": "Sports",
-      "source": "Sportstar",
-      "url": "https://sportstar.thehindu.com/badminton/bwf-world-junior-team-championships-2026-all-you-need-to-know/article71544806.ece",
-      "relevance_score": 0.8611,
-      "published_date": "2026-10-06"
-    },
-    {
-      "id": 11914,
-      "title": "Cabinet adopts resolution hailing Modi’s achievements as PM, Gujarat CM in last 25 years",
-      "summary": "• Modi has been in power in Gujarat for 25 years, including as the state's chief minister.\n• He has also been Gujarat's prime minister for the past two years.\n• He was sworn in as PM on May 14.\n• He is also Gujarat's first non-Gujarat chief minister since 1998.",
-      "category": "Polity & Governance",
-      "source": "Hindustan Times - India",
-      "url": "https://www.hindustantimes.com/india-news/cabinet-adopts-resolution-hailing-modi-achievements-as-pm-gujarat-cm-in-last-25-years-101791313644243.html",
-      "relevance_score": 0.8564,
-      "published_date": "2026-10-06"
-    },
-    {
-      "id": 11887,
-      "title": "In Islamabad, Guterres calls for end to US-Iran conflict",
-      "summary": "• Secretary-general calls for an end to the conflict between the U.S. and Iran in the Middle East.\n• He calls on both sides to work together to find a solution to the crisis.\n• Guteres: \"We need to end the conflict in the region and the region in general\".",
-      "category": "International Relations",
-      "source": "UN News",
-      "url": "https://news.un.org/feed/view/en/story/2026/10/1168532",
-      "relevance_score": 0.8552,
-      "published_date": "2026-10-06"
-    },
-    {
-      "id": 11884,
-      "title": "A.P. government gives nod for new Rajamahendravaram police commissionerate",
-      "summary": "• Rajamaendravaram is located in the heart of the city.\n• The new commissionerate will be based in the city's central police station.\n• The commissionerate is expected to be completed by the end of the year.\n• It will be the first of its kind in the state, and the second in India.",
-      "category": "Polity & Governance",
-      "source": "The Hindu - National",
-      "url": "https://www.thehindu.com/news/national/andhra-pradesh/ap-government-gives-nod-for-new-rajamahendravaram-police-commissionerate/article71551469.ece",
-      "relevance_score": 0.855,
-      "published_date": "2026-10-06"
-    },
-    {
-      "id": 11883,
-      "title": "Gang on police radar after reported extortion at Vidyaranyapura spa",
-      "summary": "• Police say they are looking into reports of extortion at the spa.\n• The incident occurred on the third day of a three-day manhunt for the gang.\n• The gang is believed to have targeted a spa in the resort town of Vidyaratnagar in Andhra Pradesh.\n• Police are investigating the reports of alleged extortion.",
-      "category": "Polity & Governance",
-      "source": "The Hindu - National",
-      "url": "https://www.thehindu.com/news/national/karnataka/gang-on-police-radar-after-reported-extortion-at-vidyaranyapura-spa/article71551148.ece",
-      "relevance_score": 0.855,
-      "published_date": "2026-10-06"
-    },
-    {
-      "id": 11896,
-      "title": "City-wide low-emission zone for Delhi realistic near-term goal: CAQM official",
-      "summary": "• City-wide 'low-emissions zone' is part of Delhi's plan to reduce carbon emissions from cars and trucks.\n• Delhi is home to one of the world's largest car fleets, with more than 1.5 million vehicles.\n• The city is also home to some of India's most polluted cities.",
-      "category": "Science & Technology",
-      "source": "Times of India - India",
-      "url": "https://timesofindia.indiatimes.com/india/city-wide-low-emission-zone-for-delhi-realistic-near-term-goal-caqm-official/articleshow/134746665.cms",
-      "relevance_score": 0.8541,
-      "published_date": "2026-10-06"
-    },
-    {
-      "id": 11888,
-      "title": "Pakistan honours UN chief Guterres with Nishan-e-Imtiaz in a first",
-      "summary": "• It is a first for the country, which has been home to the United Nations since 1945.\n• Pakistan's prime minister has been in office since 2007.\n• He was sworn in as prime minister on July 31, 2007.\n• The ceremony took place in Islamabad's Red Mosque.\n• It was the first of its kind in the country.",
-      "category": "International Relations",
-      "source": "India Today - India",
-      "url": "https://www.indiatoday.in/world/story/pakistan-honours-un-chief-antonio-guterres-with-nishan-e-imtiaz-ptag-3011141-2026-10-06?utm_source=rss",
-      "relevance_score": 0.8516,
-      "published_date": "2026-10-06"
-    },
-    {
-      "id": 11878,
-      "title": "Agnikul closer to launch, fires 3D-printed engine that will power space rocket",
-      "summary": "• Agnikul will launch a space rocket from Kazakhstan in 2018.\n• The rocket will be powered by a 3D printed engine made of 3,000 pieces of metal.\n• The engine will be made from 3,500 pieces of aluminum.\n• It will be used to power the space rocket's engines.",
-      "category": "Science & Technology",
-      "source": "India Today - India",
-      "url": "https://www.indiatoday.in/science/story/agnikul-closer-to-launch-startup-fires-3d-printed-engine-that-will-power-space-rocket-3010960-2026-10-06?utm_source=rss",
-      "relevance_score": 0.8479,
-      "published_date": "2026-10-06"
-    },
-    {
-      "id": 11843,
-      "title": "Centre elevates three Chief Justices to Supreme Court",
-      "summary": "• Centre also elevates two other Justices and a Deputy Chief Justice to the high court.\n• Centre has also appointed three more Justices, including two women, to the Supreme Court of India.\n• The Supreme Court is the highest court in the country and is made up of the country's highest court of appeals.\n• It was established in 17th century and was known as the Court of Appeal.",
-      "category": "Polity & Governance",
-      "source": "The Hindu - National",
-      "url": "https://www.thehindu.com/news/national/centre-elevates-three-chief-justices-to-supreme-court/article71548242.ece",
-      "relevance_score": 0.8438,
-      "published_date": "2026-10-06"
-    },
-    {
-      "id": 11909,
-      "title": "Iceland courts India for geothermal, CCUS, ‘carbon-to-stone’ technologies",
-      "summary": "• ‘Carbon-To-Stone’ technology is a form of geothermal energy.\n• Iceland has been developing geothermal power plants since the 1970s.\n• The country has also been developing CCUS technology since the 1990s.\n• For more information on Iceland’s geothermal projects, go to: www.icelandgeothermal.com.",
-      "category": "Science & Technology",
-      "source": "The Hindu - Business",
-      "url": "https://www.thehindu.com/business/Industry/iceland-courts-india-for-geothermal-ccus-carbon-to-stone-technologies/article71552541.ece",
-      "relevance_score": 0.839,
-      "published_date": "2026-10-06"
-    },
-    {
-      "id": 11874,
-      "title": "Meet Sartaj Singh Gandhi, the student who built a sensor to detect spoiled meat",
-      "summary": "• Sartj Singh Gandhi is a student at the University of Rajasthan in India.\n• He is studying to be a doctor and hopes to work in the food industry.\n• He also hopes to one day start a company that makes sensors to detect spoilage in meat.",
-      "category": "Science & Technology",
-      "source": "Times of India - World",
-      "url": "https://timesofindia.indiatimes.com/science/discovery/meet-sartaj-singh-gandhi-the-new-jersey-student-who-built-a-sensor-to-detect-when-chicken-turkey-and-pork-start-spoiling/articleshow/134724763.cms",
-      "relevance_score": 0.8377,
-      "published_date": "2026-10-06"
-    },
-    {
-      "id": 11899,
-      "title": "Astronomers Solve Cosmic Cold Case with NASA Hubble Data",
-      "summary": "• The case has been unsolved for more than 100 years.\n• The cause of the cold case is believed to have been the collapse of the solar system in the 1980s and 1990s.\n• For more information on the case, visit: http://www.nasa.gov/coldcase.",
-      "category": "Science & Technology",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/image-article/astronomers-solve-cosmic-cold-case-with-nasa-hubble-data/",
-      "relevance_score": 0.8375,
-      "published_date": "2026-10-06"
-    },
-    {
-      "id": 11882,
-      "title": "Andhra Pradesh High Court refuses to halt Google data centre project",
-      "summary": "• Google to build data centre in Andhra Pradesh's Guntur district.\n• The project is part of a larger plan to build a data centre across India.\n• Google says it will build data centres across India and the world.\n• The company is also building data centres in Mumbai, Hyderabad and Pune in the state of Telangana.",
-      "category": "Polity & Governance",
-      "source": "The Hindu - National",
-      "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-high-court-refuses-to-halt-google-data-centre-project/article71551864.ece",
-      "relevance_score": 0.8369,
-      "published_date": "2026-10-06"
-    },
-    {
-      "id": 11918,
-      "title": "Cabinet adopts resolution hailing achievements of PM Modi",
-      "summary": "• PM Modi has been in office for less than a year.\n• He was sworn in as Prime Minister on May 24.\n• He is the first Indian prime minister to hold the post in the country's history.\n• He has also served as the Prime Minister of India since May 24, 2012, to May 26, 2013.\n• He took charge of the country from PM Narendra Modi in May 2013.",
-      "category": "Polity & Governance",
-      "source": "Times of India - India",
-      "url": "https://timesofindia.indiatimes.com/india/cabinet-adopts-resolution-hailing-achievements-of-pm-modi/articleshow/134749886.cms",
-      "relevance_score": 0.8356,
-      "published_date": "2026-10-06"
-    },
-    {
-      "id": 11861,
-      "title": "Honda Elevate facelift launched in India: Price, design, features and more",
-      "summary": "• Honda Elevate Facelift will go on sale later this year in India.\n• It will be India's first all-wheel-drive Honda Civic model.\n• The car will be priced between Rs 30,000 and Rs 40,000.\n• It is available in two versions, with prices starting at Rs 14,000 in India and Rs 20,000 elsewhere.",
-      "category": "Science & Technology",
-      "source": "India Today - India",
-      "url": "https://www.indiatoday.in/auto/cars/story/honda-elevate-facelift-launched-in-india-price-design-features-and-more-3010618-2026-10-06?utm_source=rss",
-      "relevance_score": 0.8282,
-      "published_date": "2026-10-06"
-    },
-    {
-      "id": 11917,
-      "title": "From Gujarat CM to India's PM: Narendra Modi's 25 years in office",
-      "summary": "• Narendra Modi: The 25 years of my political career.\n• Modi: My 25 years as India's prime minister.\n• Modi on Modi: I'm proud of what I've achieved.\n• Modi's government: I've done a lot for Gujarat and the state.\n• Modi and his family have been in Gujarat for 25 years.\n• Modi has been Gujarat's chief minister since 2002.",
-      "category": "Polity & Governance",
-      "source": "Times of India - India",
-      "url": "https://timesofindia.indiatimes.com/india/from-gujarat-cm-to-indias-pm-modis-25-years-in-office/articleshow/134752463.cms",
-      "relevance_score": 0.8234,
-      "published_date": "2026-10-06"
-    },
-    {
-      "id": 11862,
-      "title": "Saudi airports hit as Gaza strike kills one amid widening Middle East tensions",
-      "summary": "• Saudi airports are among the first to be hit by a Gaza strike in recent days.\n• Gaza strikes kill one in Saudi Arabia amid widening Mideast tensions.\n• Gaza strike also kills one inSaudi Arabia as Gaza strikes kills one on Saudi Arabia's King Fahad International Airport.\n• Gaza is the latest in a series of strikes in the region.",
-      "category": "National News",
-      "source": "India Today - India",
-      "url": "https://www.indiatoday.in/world/story/saudi-airport-attacks-gaza-airstrike-israel-october-7-anniversary-middle-east-tensions-ptag-3010767-2026-10-06?utm_source=rss",
-      "relevance_score": 0.8199,
-      "published_date": "2026-10-06"
     }
   ],
   "count": 2000,
-  "updated_at": "2026-12-04T04:55:52.677528Z"
+  "updated_at": "2026-12-04T13:48:29.243818Z"
 }
