@@ -41,22 +41,22 @@
       "published_date": "2026-12-06"
     },
     {
-      "id": 14852,
-      "title": "PM Modi’s Madurai Temple Visit: Karthigai Deepam Dispute, CRPF Deployment & Political Heat | News18",
-      "summary": "• More than 6,000 police personnel, along with the Special Protection Group and Central Reserve Police Force, have been deployed across Madurai.\n• Nearly 280 CRPF personnel remain stationed on Thiruparankundram Hill, guarding the Deepathoon, nearby temples, the dargah area and the hill pathway.\n• The deployment follows the lighting of the Karthigai Deepam at the disputed stone pillar after the Supreme Court’s intervention.",
-      "category": "Polity & Governance",
-      "source": "News18 - India",
-      "url": "https://www.news18.com/videos/breaking-news/pm-modi-s-madurai-temple-visit-karthigai-deepam-dispute-crpf-deployment-political-heat-news18-10455008.html",
-      "relevance_score": 0.91,
-      "published_date": "2026-12-06"
-    },
-    {
       "id": 14845,
       "title": "Ladakh election results LIVE: Congress wins 50 of 97 seats in hill council polls; Independents bag more than BJP's 20",
       "summary": "• Ladakh election results LIVE: Congress wins 50 of 97 seats in hill council polls.\n• Independents bag more than BJP's 20 seats in the hill council elections.\n• BJP wins 20 of the 97 seats, while Congress bagged 50 out of 97.\n• Results will be announced at 8.30pm on Thursday.\n• Click here for LIVE updates on the election results in Ladakh, Haryana and Punjab.",
       "category": "Polity & Governance",
       "source": "Hindustan Times - India",
       "url": "https://www.hindustantimes.com/india-news/ladakh-hill-council-election-results-live-lahdc-updates-bjp-vote-counting-8-hill-councils-sonam-wangchuk-101796531401907.html",
+      "relevance_score": 0.91,
+      "published_date": "2026-12-06"
+    },
+    {
+      "id": 14852,
+      "title": "PM Modi’s Madurai Temple Visit: Karthigai Deepam Dispute, CRPF Deployment & Political Heat | News18",
+      "summary": "• More than 6,000 police personnel, along with the Special Protection Group and Central Reserve Police Force, have been deployed across Madurai.\n• Nearly 280 CRPF personnel remain stationed on Thiruparankundram Hill, guarding the Deepathoon, nearby temples, the dargah area and the hill pathway.\n• The deployment follows the lighting of the Karthigai Deepam at the disputed stone pillar after the Supreme Court’s intervention.",
+      "category": "Polity & Governance",
+      "source": "News18 - India",
+      "url": "https://www.news18.com/videos/breaking-news/pm-modi-s-madurai-temple-visit-karthigai-deepam-dispute-crpf-deployment-political-heat-news18-10455008.html",
       "relevance_score": 0.91,
       "published_date": "2026-12-06"
     },
@@ -218,6 +218,16 @@
       "source": "NDTV - India",
       "url": "https://www.ndtv.com/india-news/offered-union-ministers-post-rjd-mp-sudhakar-singh-on-delimitation-vote-12424415#publisher=newsstand",
       "relevance_score": 0.814,
+      "published_date": "2026-12-06"
+    },
+    {
+      "id": 14872,
+      "title": "Gadi Eisenkot announces new government, sets stage for Netanyahu's ouster in Israel",
+      "summary": "• He is the prime minister of Israel since 2008.\n• Netanyahu is expected to be ousted from office in the next few weeks.\n• He has been accused of corruption in the past and is under investigation by Israel's attorney general and the Knesset's ethics committee.",
+      "category": "Polity & Governance",
+      "source": "India Today - India",
+      "url": "https://www.indiatoday.in/world/story/gadi-eisenkot-reaches-agreement-to-form-new-israeli-government-paving-way-for-netanyahus-ouster-3055520-2026-12-07?utm_source=rss",
+      "relevance_score": 0.8117,
       "published_date": "2026-12-06"
     },
     {
@@ -19989,18 +19999,8 @@
       "url": "https://www.thehindu.com/sci-tech/technology/ai-regulations-consultation-paper-in-a-month-safety-deepfakes-among-key-focus-areas-says-vaishnaw/article71559481.ece",
       "relevance_score": 0.8164,
       "published_date": "2026-10-08"
-    },
-    {
-      "id": 12021,
-      "title": "IND vs WI, 2nd T20I — Rampant India aims to extend winning run",
-      "summary": "• CLICK HERE for all the latest India vs West Indies T20i news.\n• India vs WI: Team news, match stats, probable line-ups, odds and more.\n• Click here for more India vs World Cup 2015 news.\n• The match will be played at the Ageas Bowl in Melbourne, Australia.",
-      "category": "Sports",
-      "source": "Sportstar",
-      "url": "https://sportstar.thehindu.com/cricket/india-vs-west-indies-2nd-t20i-preview-squad-news-ind-wi-ranchi/article71560231.ece",
-      "relevance_score": 0.8146,
-      "published_date": "2026-10-08"
     }
   ],
   "count": 2000,
-  "updated_at": "2026-12-06T21:04:30.191172Z"
+  "updated_at": "2026-12-06T22:49:49.888537Z"
 }
