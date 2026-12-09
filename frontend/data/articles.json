@@ -1,6 +1,86 @@
 {
   "articles": [
     {
+      "id": 15003,
+      "title": "BIS onboards TCS to strengthen its portal Manakonline as an AI-powered digital platform",
+      "summary": "• BIS onboarded TCS for $1.2 billion in funding.\n• Manak online is a joint venture between BIS and TCS.\n• The two companies will work together on Manak's digital platform, ManakOnline.com.\n• The deal is expected to be completed by the end of the year.",
+      "category": "Science & Technology",
+      "source": "The Hindu - Business",
+      "url": "https://www.thehindu.com/business/bis-onboards-tcs-to-strengthen-its-portal-manakonline-as-an-ai-powered-digital-platform/article71794436.ece",
+      "relevance_score": 0.9118,
+      "published_date": "2026-12-09"
+    },
+    {
+      "id": 15004,
+      "title": "Sensex jumps 422 points, Nifty reclaims 26,000 mark on buying in IT, banking shares",
+      "summary": "• Nifty reclaimed the 26,00 mark on buy in IT,.\n• Sensex was up 422 points; Nifty rose 422 points to 26,081.50 at close of trading on Friday.\n• NSE up 1.7% to 4,917; BSE up 2.7%, NSPL up 3.7%.",
+      "category": "Economy & Banking",
+      "source": "The Hindu - Business",
+      "url": "https://www.thehindu.com/business/markets/sensex-jumps-422-points-nifty-reclaims-26000-mark-on-buying-in-it-banking-shares/article71794233.ece",
+      "relevance_score": 0.91,
+      "published_date": "2026-12-09"
+    },
+    {
+      "id": 15010,
+      "title": "BJP vs SP: Heated Political Exchange Over Akhilesh Yadav's Ayodhya Visit | Ram Mandir Visit News",
+      "summary": "• Akhilesh Yadav's visit to Ayodhya has triggered a sharp political exchange between the Bharatiya Janata Party (BJP) and the Samajwadi Party (SP) The episode has brought religious symbolism, political messaging and the competing narratives of the BJP and SP into focus as Uttar Pradesh moves towards….\n• The SP has pushed back against the criticism and accused people associated with the BJP of creating disruption during his visit.\n• After offering prayers at the Ram Janmabhoomi Temple and Hanuman Garhi alongside his wife Dimple Yadav, the SP chief faced criticism from BJP leaders, who questioned the timing of his visit and accused him of seeking political mileage ahead of the 2027 Uttar Pradesh Assembly elections.BJP leaders….\n• N18oc_india n18oc_breaking-news CNN-News18 is your trusted source for breaking news, updates, and in-depth analysis from around the world.\n• CNN-News18 is dedicated to bringing you the latest news, trends, and insights, helping you stay informed and up-to-date.\n• Follow Every Breaking Story LIVE 🔴Watch News18 LIVE 24x7: https://youtube.com/live/rfDx1HMvXbQFollow us on Google: news18.co/cn18gFollow CNN News18 on X: https://x.com/CNNnews18Follow CNN News18 on Instagram: https://www.instagram.com/cnnnews18/Follow CNN News18 on Facebook: facebook.com/cnnnews18….",
+      "category": "State News",
+      "source": "News18 - India",
+      "url": "https://www.news18.com/videos/india/bjp-vs-sp-heated-political-exchange-over-akhilesh-yadav-s-ayodhya-visit-ram-mandir-visit-news-10459429.html",
+      "relevance_score": 0.91,
+      "published_date": "2026-12-09"
+    },
+    {
+      "id": 15006,
+      "title": "Trump plans longest Florida stay during presidency, with G20 summit and major projects lined up in Palm Beach: Report",
+      "summary": "• Trump plans longest stay in Florida during his presidency, according to reports.\n• He is expected to stay at his Florida home through the end of the year.\n• The president is also expected to travel to New York for the G20 Summit in New York.\n• The White House says he will stay at the White House through the middle of next month.",
+      "category": "International Relations",
+      "source": "Hindustan Times - World",
+      "url": "https://www.hindustantimes.com/world-news/us-news/trump-plans-longest-florida-stay-during-presidency-with-g20-summit-and-major-projects-lined-up-in-palm-beach-report-101796777817526.html",
+      "relevance_score": 0.858,
+      "published_date": "2026-12-09"
+    },
+    {
+      "id": 15011,
+      "title": "World Athletics must capitalise on commerical potential when Dentsu deal ends: Sebastian Coe",
+      "summary": "• World Athletics must Capitalise on Commercial Potential when Dentedu deal end, says World Athletics chief Sebastian Coo.\n• Coe: We need to make the most of the commercial potential of our sport.\n• We must make the best of our commercial potential, says Coe, and use it to our advantage in the future.",
+      "category": "Sports",
+      "source": "Sportstar",
+      "url": "https://sportstar.thehindu.com/athletics/world-athletics-commerical-potential-dentsu-deal-sebastian-coe/article71794129.ece",
+      "relevance_score": 0.853,
+      "published_date": "2026-12-09"
+    },
+    {
+      "id": 15009,
+      "title": "Nitin Gadkari suggests innovative concept, says 2 Maharashtra highway projects can store over 38 crore litres of water",
+      "summary": "• Nitin GadKari: 2 Maharashtra highways projects can storage over 38 crores litres of drinking water.\n• He says they can be used to store water for a long time.\n• He adds: This is an innovative way of storing water.",
+      "category": "Science & Technology",
+      "source": "LiveMint - News",
+      "url": "https://www.livemint.com/news/india/nitin-gadkari-suggests-innovative-concept-says-2-maharashtra-highway-projects-can-store-over-38-crore-litres-of-water-11796805590457.html",
+      "relevance_score": 0.8254,
+      "published_date": "2026-12-09"
+    },
+    {
+      "id": 15007,
+      "title": "Fresh boost to India's growth outlook: ADB raises FY27 GDP forecast to 7.1%; here's why",
+      "summary": "• Fresh boost to India's growth outlook: ADB raises fiscal year 2015-16 growth forecast to 8.1%.\n• India's economy grew 7.7% in 2014, ADB says.\n• India's GDP growth forecast for 2015-2016 is 7.8%, according to the ADB.\n• India is one of the world's fastest growing economies.",
+      "category": "Economy & Banking",
+      "source": "Times of India - Business",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/fresh-boost-to-indias-growth-outlook-adb-raises-fy27-gdp-forecast-to-7-1-heres-why/articleshow/136584703.cms",
+      "relevance_score": 0.8182,
+      "published_date": "2026-12-09"
+    },
+    {
+      "id": 15008,
+      "title": "Secretary-General of ASEAN meets with Minister for Trade of the Republic of Korea",
+      "summary": "• Secretary-General visits Seoul to meet with Korean trade minister.\n• ASEan and South Korea have been at odds over trade in recent years.\n• The two countries have been locked in a bitter trade dispute over North Korea's nuclear weapons program.\n• The U.S. has accused South Korea of cheating on its nuclear deal with the U.N.",
+      "category": "International Relations",
+      "source": "ASEAN Secretariat",
+      "url": "https://asean.org/secretary-general-of-asean-meets-with-minister-for-trade-of-the-republic-of-korea-2/",
+      "relevance_score": 0.8144,
+      "published_date": "2026-12-09"
+    },
+    {
       "id": 14954,
       "title": "Digital Platform For Registration Of 40 Lakh Healthcare Professionals Launched",
       "summary": "• It will be used to register healthcare professionals across the country.\n• It is expected to be used by around 40,000 healthcare professionals around the world.\n• For confidential support call the Samaritans in the UK on 08457 90 90 90, visit a local Samaritans branch or click here for details.",
@@ -41,26 +121,6 @@
       "published_date": "2026-12-08"
     },
     {
-      "id": 14971,
-      "title": "Akhilesh's Ayodhya Visit: Nitesh Rane Attacks, AIMPLB Sends Samajwadi Party a Warning | News18",
-      "summary": "• Samajwadi Party chief Akhilesh Yadav's visit to Ayodhya and the Ram Janmabhoomi temple has triggered a fresh political confrontation.\n• Maharashtra Minister Nitesh Rane has taken aim at the SP leader and the All India Muslim Personal Law Board (AIMPLB) Rane's remarks add to the criticism surrounding Yadav’s decision to visit the Ram temple.\n• Questioning the timing of the temple visit ahead of the 2027 Uttar Pradesh Assembly elections, Faruqi said that Muslim voters know who has stood by them.\n• Meanwhile, AIMPLB's Kamal Faruqi has cautioned the Samajwadi Party against taking Muslim voters for granted.",
-      "category": "State News",
-      "source": "News18 - India",
-      "url": "https://www.news18.com/videos/breaking-news/akhilesh-s-ayodhya-visit-nitesh-rane-attacks-aimplb-sends-samajwadi-party-a-warning-news18-10457506.html",
-      "relevance_score": 0.91,
-      "published_date": "2026-12-08"
-    },
-    {
-      "id": 14970,
-      "title": "Akhilesh's Ayodhya Visit, Karnataka Protest Bill & Pakistan-Afghanistan Tensions | Raw Report",
-      "summary": "• Samajwadi Party chief Akhilesh Yadav's visit to Ayodhya's Ram temple has triggered a political debate ahead of the 2027 Uttar Pradesh Assembly elections.\n• Some seers have demanded an apology over the 1990 police firing on kar sevaks during the tenure of his father, Mulayam Singh Yadav.\n• Concerns over public protest rights in Karnataka and rising tensions between Pakistan and Afghanistan.\n• -report n18oc_indiaCNN-News18 is your trusted source for breaking news, updates, and in-depth analysis from around the world.\n• CNN-News18 is dedicated to bringing you the latest news, trends, and insights, helping you stay informed and up-to-date.\n• Follow Every Breaking Story LIVE 🔴Watch News18 LIVE 24x7: https://youtube.com/live/rfDx1HMvXbQFollow us on Google: news18.co/cn18gFollow CNN News18 on X: https://x.com/CNNnews18Follow CNN News18 on Instagram: https://www.instagram.com/cnnnews18/Follow CNN News18 on Facebook: facebook.com/cnnnews18….",
-      "category": "State News",
-      "source": "News18 - India",
-      "url": "https://www.news18.com/videos/raw-report/akhilesh-s-ayodhya-visit-karnataka-protest-bill-pakistan-afghanistan-tensions-raw-report-10457581.html",
-      "relevance_score": 0.91,
-      "published_date": "2026-12-08"
-    },
-    {
       "id": 14969,
       "title": "PM Modi, Sukhbir Singh Badal Share Stage: Farmers, Drugs & Punjab Polls 2027 Battle | News18",
       "summary": "• Prime Minister Narendra Modi is set to share the stage with Shiromani Akali Dal (SAD) president Sukhbir Singh Badal at a major BJP-SAD rally in Moga, Punjab.\n• The Sadbhavna Rally marks the first major joint show of strength by the two parties since they revived their alliance in November.\n• The gathering also coincides with the 99th birth anniversary of former Punjab Chief Minister Parkash Singhbadal.\n• -newsn18oc_indiaCNN-News18 is your trusted source for breaking news, updates, and in-depth analysis from around the world.\n• CNN-News18 is dedicated to bringing you the latest news, trends, and insights, helping you stay informed and up-to-date.\n• Follow Every Breaking Story LIVE 🔴Watch News18 LIVE 24x7: https://youtube.com/live/rfDx1HMvXbQFollow us on Google: news18.co/cn18gFollow CNN News18 on X: https://x.com/CNNnews18Follow CNN News18 on Instagram: https://www.instagram.com/cnnnews18/Follow CNN News18 on Facebook: facebook.com/cnnnews18….",
@@ -87,6 +147,26 @@
       "category": "International Relations",
       "source": "News18 - India",
       "url": "https://www.news18.com/videos/india/india-canada-reset-70-billion-trade-target-by-2030-pm-modi-s-canada-visit-india-canada-ties-10457426.html",
+      "relevance_score": 0.91,
+      "published_date": "2026-12-08"
+    },
+    {
+      "id": 14971,
+      "title": "Akhilesh's Ayodhya Visit: Nitesh Rane Attacks, AIMPLB Sends Samajwadi Party a Warning | News18",
+      "summary": "• Samajwadi Party chief Akhilesh Yadav's visit to Ayodhya and the Ram Janmabhoomi temple has triggered a fresh political confrontation.\n• Maharashtra Minister Nitesh Rane has taken aim at the SP leader and the All India Muslim Personal Law Board (AIMPLB) Rane's remarks add to the criticism surrounding Yadav’s decision to visit the Ram temple.\n• Questioning the timing of the temple visit ahead of the 2027 Uttar Pradesh Assembly elections, Faruqi said that Muslim voters know who has stood by them.\n• Meanwhile, AIMPLB's Kamal Faruqi has cautioned the Samajwadi Party against taking Muslim voters for granted.",
+      "category": "State News",
+      "source": "News18 - India",
+      "url": "https://www.news18.com/videos/breaking-news/akhilesh-s-ayodhya-visit-nitesh-rane-attacks-aimplb-sends-samajwadi-party-a-warning-news18-10457506.html",
+      "relevance_score": 0.91,
+      "published_date": "2026-12-08"
+    },
+    {
+      "id": 14970,
+      "title": "Akhilesh's Ayodhya Visit, Karnataka Protest Bill & Pakistan-Afghanistan Tensions | Raw Report",
+      "summary": "• Samajwadi Party chief Akhilesh Yadav's visit to Ayodhya's Ram temple has triggered a political debate ahead of the 2027 Uttar Pradesh Assembly elections.\n• Some seers have demanded an apology over the 1990 police firing on kar sevaks during the tenure of his father, Mulayam Singh Yadav.\n• Concerns over public protest rights in Karnataka and rising tensions between Pakistan and Afghanistan.\n• -report n18oc_indiaCNN-News18 is your trusted source for breaking news, updates, and in-depth analysis from around the world.\n• CNN-News18 is dedicated to bringing you the latest news, trends, and insights, helping you stay informed and up-to-date.\n• Follow Every Breaking Story LIVE 🔴Watch News18 LIVE 24x7: https://youtube.com/live/rfDx1HMvXbQFollow us on Google: news18.co/cn18gFollow CNN News18 on X: https://x.com/CNNnews18Follow CNN News18 on Instagram: https://www.instagram.com/cnnnews18/Follow CNN News18 on Facebook: facebook.com/cnnnews18….",
+      "category": "State News",
+      "source": "News18 - India",
+      "url": "https://www.news18.com/videos/raw-report/akhilesh-s-ayodhya-visit-karnataka-protest-bill-pakistan-afghanistan-tensions-raw-report-10457581.html",
       "relevance_score": 0.91,
       "published_date": "2026-12-08"
     },
@@ -19919,88 +19999,8 @@
       "url": "https://www.thehindu.com/news/national/dyfi-to-move-supreme-court-over-alleged-illegal-detention-torture-of-activists/article71571975.ece",
       "relevance_score": 0.8743,
       "published_date": "2026-10-11"
-    },
-    {
-      "id": 12132,
-      "title": "\"Wouldn't Bow To Nuclear Blackmail\": India's Rebuttal To Pakistan At UN",
-      "summary": "• India: We won't bow to Pakistan's nuclear blackmail.\n• India's response: \"We are not a nuclear state.\n• We are a nation of peace and brotherly people\" India's reaction: \"I am proud to be an Indian.",
-      "category": "International Relations",
-      "source": "NDTV - World",
-      "url": "https://www.ndtv.com/india-news/wouldnt-bow-to-nuclear-blackmail-indias-rebuttal-to-pakistan-at-un-12168880#publisher=newsstand",
-      "relevance_score": 0.8639,
-      "published_date": "2026-10-11"
-    },
-    {
-      "id": 12139,
-      "title": "Two Bengaluru students selected for finals of India’s Young Innovators Samsung Solve 2026",
-      "summary": "• Two Bengaluru students were selected for the finals of the Samsung Solving 2026 competition.\n• The finals will be held in New Delhi on November 14 and 15.\n• The winners will be announced on November 17 and 18 at a press conference in Delhi.",
-      "category": "Science & Technology",
-      "source": "The Hindu - National",
-      "url": "https://www.thehindu.com/news/national/karnataka/two-bengaluru-students-selected-for-finals-of-indias-young-innovators-samsung-solve-2026/article71571896.ece",
-      "relevance_score": 0.8502,
-      "published_date": "2026-10-11"
-    },
-    {
-      "id": 12125,
-      "title": "KMAT Result 2026 Out: Check Steps To Download, Other Details",
-      "summary": "• Click here to download the KMAT results for the year of 2026.\n• K MAT Results 2025 Out: Click steps to download, other details.\n• KMat Results 2027 Out: check steps todownload, otherdetails.",
-      "category": "Science & Technology",
-      "source": "NDTV - India",
-      "url": "https://www.ndtv.com/education/kmat-result-2026-out-check-steps-to-download-other-details-12168164#publisher=newsstand",
-      "relevance_score": 0.8392,
-      "published_date": "2026-10-11"
-    },
-    {
-      "id": 12136,
-      "title": "Stay away from Saudi airports: Houthis warn airlines after striking Riyadh airport",
-      "summary": "• Houthis strike Riyadh airport in bid to oust Saudi Arabia's King Fahad ruler from power.\n• Saudi government blames Houthis for the attack, says it is working with the rebels to find a solution to the crisis.\n• The Houthis claim responsibility for other attacks on Saudi airports in recent months, including one in December.",
-      "category": "National News",
-      "source": "India Today - India",
-      "url": "https://www.indiatoday.in/world/story/houthis-warn-airlines-avoid-saudi-airports-riyadh-airport-strike-killed-third-attack-week-3014842-2026-10-11?utm_source=rss",
-      "relevance_score": 0.8345,
-      "published_date": "2026-10-11"
-    },
-    {
-      "id": 12128,
-      "title": "KTR seeks early construction of JNTU engineering college campus in Sircilla",
-      "summary": "• KTR wants to build a campus on the site of a former military base in the area.\n• JNTu is a leading engineering college in the state, with more than 1,000 students and faculty members.\n• It is located in the heart of the city's industrial heartland, near the city centre.",
-      "category": "Science & Technology",
-      "source": "The Hindu - National",
-      "url": "https://www.thehindu.com/news/national/telangana/ktr-seeks-early-construction-of-jntu-engineering-college-campus-in-sircilla/article71570896.ece",
-      "relevance_score": 0.8317,
-      "published_date": "2026-10-11"
-    },
-    {
-      "id": 12149,
-      "title": "Brain Stimulation Centre inaugurated at Lalitha PVS Institute of Medical Sciences in Guntur",
-      "summary": "• Brain Stimulation Center inaugurated on January 1, 2014 at Lalita P VS Institute of medical Sciences.\n• It will provide brain-stimulation treatment to patients with brain damage.\n• It is the first of its kind in the state of Karnataka.",
-      "category": "Science & Technology",
-      "source": "The Hindu - National",
-      "url": "https://www.thehindu.com/news/national/andhra-pradesh/brain-stimulation-centre-inaugurated-at-lalitha-pvs-institute-of-medical-sciences-in-guntur/article71572024.ece",
-      "relevance_score": 0.8292,
-      "published_date": "2026-10-11"
-    },
-    {
-      "id": 12127,
-      "title": "Abhijeet Dipke, Other CJP Leaders Produced Before Executive Magistrate",
-      "summary": "• CJP leaders produced before executive Magistrate to show their loyalty to the country.\n• Dipke is a former chief justice of the Bombay High Court.\n• He was sworn in as CJP on August 1, 2013.\n• He has served as the CJP for the last four years.",
-      "category": "Polity & Governance",
-      "source": "News18 - India",
-      "url": "https://www.news18.com/india/abhijeet-dipke-other-cjp-leaders-to-be-produced-before-executive-magistrate-after-detention-protest-jantar-mantar-10376577.html",
-      "relevance_score": 0.8274,
-      "published_date": "2026-10-11"
-    },
-    {
-      "id": 12140,
-      "title": "BJP eyes two of three municipalities in North Kadapa",
-      "summary": "• BJP has been in power in Kadapa for more than a decade.\n• It is the largest political party in the state, followed by the Communist Party of Nepal-Patiala (CPN-P) and the Social Democratic Party (SDPP).\n• The BJP is the main opposition party in both Kadapa and the PDP-P.",
-      "category": "State News",
-      "source": "The Hindu - National",
-      "url": "https://www.thehindu.com/news/national/andhra-pradesh/bjp-eyes-two-of-three-municipalities-in-north-kadapa/article71571810.ece",
-      "relevance_score": 0.8088,
-      "published_date": "2026-10-11"
     }
   ],
   "count": 2000,
-  "updated_at": "2026-12-09T01:40:38.453727Z"
+  "updated_at": "2026-12-09T10:16:50.770078Z"
 }
