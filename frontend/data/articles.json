@@ -1,6 +1,26 @@
 {
   "articles": [
     {
+      "id": 15104,
+      "title": "Pakistan, U.S. discuss trade, security, regional issues in bilateral talks held after nearly a decade",
+      "summary": "• Talks come after nearly a decade of talks between the two countries.\n• Pakistan and the United States have been at odds over Kashmir for years.\n• The two countries have a long-running dispute over Kashmir, which is claimed by the Naga tribe of the Pakistani Himalayas.\n• Security Council has passed a resolution condemning Pakistan's actions in the Kashmir region.",
+      "category": "International Relations",
+      "source": "The Hindu - International",
+      "url": "https://www.thehindu.com/news/international/pakistan-us-discuss-trade-security-regional-issues-in-bilateral-talks-held-after-nearly-a-decade/article71803024.ece",
+      "relevance_score": 0.9261,
+      "published_date": "2026-12-11"
+    },
+    {
+      "id": 15107,
+      "title": "Punjab Kings writes to BCCI to reclaim Jansen’s Rs. 7 crore; co-owner Mohit Burman calls for ‘punitive action’ over last-minute withdrawals",
+      "summary": "• Punjab Kings writes to BCCI to reclaim Jansen’s Rs. 7 crore.\n• Co-owner Mohit Burman calls for ‘punitive action’ over last-minute withdrawals.\n• Jansen was due to play for India against Sri Lanka in a T20 match on Sunday.\n• He withdrew the money at the last minute, leaving Punjab Kings short of cash.",
+      "category": "Sports",
+      "source": "Sportstar",
+      "url": "https://sportstar.thehindu.com/cricket/ipl/ipl-news/punjab-kings-mohit-burman-marco-jansen-retirement-ipl-auction-purse/article71803210.ece",
+      "relevance_score": 0.8792,
+      "published_date": "2026-12-11"
+    },
+    {
       "id": 15098,
       "title": "Gadi Eisenkot Is Israel's New PM. What It Means For India",
       "summary": "• What it Means For Israel's Relations With The U.S. And The Middle East.\n• How It Will Affect Israel's Relationship With The United States.\n• How it Will affect Israel's relations with the U.K. and the rest of the world.\n• And how it will affect the Middle East as a whole.",
@@ -18,6 +38,16 @@
       "source": "The Hindu - National",
       "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhr-pradeshs-traditional-terracotta-artisans-stare-at-crumbling-future/article71801171.ece",
       "relevance_score": 0.8567,
+      "published_date": "2026-12-11"
+    },
+    {
+      "id": 15106,
+      "title": "In Assam, alleged mafia payments, hiked land revenue rates hurt families already facing high inflation",
+      "summary": "• In some cases, families have been forced to leave their homes.\n• In other cases, the families have had to move to other parts of the state.\n• In one case, a family had to leave its home because of the alleged payments by a local mafia.\n• In another, families had to abandon their homes due to the increased cost of living.",
+      "category": "Economy & Banking",
+      "source": "The Hindu - Business",
+      "url": "https://www.thehindu.com/news/national/assam/in-assam-alleged-mafia-payments-hiked-land-revenue-rates-hurt-families-already-facing-high-inflation/article71800437.ece",
+      "relevance_score": 0.8285,
       "published_date": "2026-12-11"
     },
     {
@@ -121,22 +151,22 @@
       "published_date": "2026-12-10"
     },
     {
+      "id": 15068,
+      "title": "South Korea's parliament impeaches Supreme Court chief justice in historic first",
+      "summary": "• South Korean parliament impeached chief justice of Supreme Court of the Supreme Court.\n• South Korea's president impeached the chief justice earlier this month.\n• The impeachments were the first of their kind in the country's history.\n• The country's parliament has never before impeached a chief justice at the highest level of the court.",
+      "category": "Polity & Governance",
+      "source": "Times of India - World",
+      "url": "https://timesofindia.indiatimes.com/world/rest-of-world/south-koreas-parliament-impeaches-supreme-court-chief-justice-in-historic-first/articleshow/136618254.cms",
+      "relevance_score": 0.91,
+      "published_date": "2026-12-10"
+    },
+    {
       "id": 15060,
       "title": "South Korea parliament impeaches Chief Justice over martial law cases",
       "summary": "• Chief Justice impeached over cases related to martial law.\n• South Korea's President impeaches President Park Geun-hye over his handling of martial law case.\n• President Park: I will not resign over the impeachment.",
       "category": "Polity & Governance",
       "source": "The Hindu - International",
       "url": "https://www.thehindu.com/news/international/south-korea-parliament-impeaches-chief-justice-over-martial-law-cases/article71799100.ece",
-      "relevance_score": 0.91,
-      "published_date": "2026-12-10"
-    },
-    {
-      "id": 15084,
-      "title": "Supreme Court refuses AITA’s request to make election results public",
-      "summary": "• Supreme Court refused to make results public, citing privacy rights.\n• AITa says it will appeal to the U.S. Court of Appeals for the Supreme Court of Appeal.\n• The Supreme Court is expected to rule on the case in the next few days.\n• The case is likely to be heard by the high court next week.",
-      "category": "Polity & Governance",
-      "source": "Sportstar",
-      "url": "https://sportstar.thehindu.com/tennis/supreme-court-denies-aita-request-to-make-election-results-public-tennis-news/article71801131.ece",
       "relevance_score": 0.91,
       "published_date": "2026-12-10"
     },
@@ -151,12 +181,12 @@
       "published_date": "2026-12-10"
     },
     {
-      "id": 15068,
-      "title": "South Korea's parliament impeaches Supreme Court chief justice in historic first",
-      "summary": "• South Korean parliament impeached chief justice of Supreme Court of the Supreme Court.\n• South Korea's president impeached the chief justice earlier this month.\n• The impeachments were the first of their kind in the country's history.\n• The country's parliament has never before impeached a chief justice at the highest level of the court.",
+      "id": 15084,
+      "title": "Supreme Court refuses AITA’s request to make election results public",
+      "summary": "• Supreme Court refused to make results public, citing privacy rights.\n• AITa says it will appeal to the U.S. Court of Appeals for the Supreme Court of Appeal.\n• The Supreme Court is expected to rule on the case in the next few days.\n• The case is likely to be heard by the high court next week.",
       "category": "Polity & Governance",
-      "source": "Times of India - World",
-      "url": "https://timesofindia.indiatimes.com/world/rest-of-world/south-koreas-parliament-impeaches-supreme-court-chief-justice-in-historic-first/articleshow/136618254.cms",
+      "source": "Sportstar",
+      "url": "https://sportstar.thehindu.com/tennis/supreme-court-denies-aita-request-to-make-election-results-public-tennis-news/article71801131.ece",
       "relevance_score": 0.91,
       "published_date": "2026-12-10"
     },
@@ -19969,38 +19999,8 @@
       "url": "https://www.thehindu.com/news/national/tamil-nadu/madras-high-court-prevents-unauthorised-exhibition-of-rajinikanth-starrer-jailer-2-and-shivarajkumars-bail/article71577968.ece",
       "relevance_score": 0.8867,
       "published_date": "2026-10-13"
-    },
-    {
-      "id": 12232,
-      "title": "Trump ousts Kimberly Guilfoyle as US ambassador to Greece after corruption allegations",
-      "summary": "• GuilFoyle was accused of corruption by the Greek government.\n• She was the first woman to serve as ambassador to the country in the Obama administration.\n• The White House says she was fired over the allegations of corruption in the US embassy in Athens, Greece.\n• She is accused of accepting gifts from a Greek businessman in exchange for a job.",
-      "category": "International Relations",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cr5ynplvpg7lo?at_medium=RSS&at_campaign=rss",
-      "relevance_score": 0.8864,
-      "published_date": "2026-10-13"
-    },
-    {
-      "id": 12223,
-      "title": "USFDA accepts biosimilar application of Zydus and German firm for Keytruda",
-      "summary": "• USFDA accepted biosimilars application from ZydUS and German company for Key Truda.\n• Keytrudis is a brand-name version of the blockbuster drug Keytrudea from Bristol-Myers Squibb and Merck & Co.\n• The drug was approved in the U.S. in 2007.",
-      "category": "Science & Technology",
-      "source": "Times of India - India",
-      "url": "https://timesofindia.indiatimes.com/india/usfda-accepts-biosmilar-application-of-zydus-and-german-firm-for-keytruda/articleshow/134922599.cms",
-      "relevance_score": 0.8825,
-      "published_date": "2026-10-13"
-    },
-    {
-      "id": 12231,
-      "title": "Voyager Technologies’ Griffin-1 Completes Environmental Testing at NASA JPL",
-      "summary": "• Griffin 1 completes environmental testing at NASA's JPL in California.\n• The Griffin 1 is part of a fleet of spacecraft that will be used to explore the Earth's atmosphere.\n• The spacecraft will be operated by the U.S. Air Force and NASA.",
-      "category": "Science & Technology",
-      "source": "NASA",
-      "url": "https://science.nasa.gov/photojournal/voyager-technologies-griffin-1-completes-environmental-testing-at-nasa-jpl/",
-      "relevance_score": 0.8678,
-      "published_date": "2026-10-13"
     }
   ],
   "count": 2000,
-  "updated_at": "2026-12-11T06:25:29.901949Z"
+  "updated_at": "2026-12-11T08:12:15.221764Z"
 }
