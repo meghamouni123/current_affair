@@ -1,6 +1,16 @@
 {
   "articles": [
     {
+      "id": 15397,
+      "title": "Isro tests main parachute that will land Gaganyaan astronauts from space",
+      "summary": "• Isro test main parachute for landing astronauts in space.\n• The main parachute will be used to land astronauts on the surface of the moon.\n• The parachute will also be used for landings in Earth's atmosphere.\n• It will be tested for landing on Earth's surface and in the Moon, and for landing in space in the future.",
+      "category": "Science & Technology",
+      "source": "India Today - India",
+      "url": "https://www.indiatoday.in/science/gaganyaan-mission/story/isro-tests-main-parachute-that-will-land-gaganyaan-astronauts-from-space-3062106-2026-12-16?utm_source=rss",
+      "relevance_score": 0.8843,
+      "published_date": "2026-12-16"
+    },
+    {
       "id": 15337,
       "title": "IIT Kanpur Launches National Military Drone Technology Hub: Army Experts To Work With Scientists",
       "summary": "• Army Experts To Work With Scientists To Work with Scientists, IIT says.\n• IIT to work with U.S. military to develop drone technology.\n• Army to use drones for surveillance, intelligence, surveillance and reconnaissance.\n• Army will also use drones to test new weapons and equipment.\n• I IT will work with military to test drone technology, say IIT officials.",
@@ -87,6 +97,16 @@
       "category": "State News",
       "source": "News18 - India",
       "url": "https://www.news18.com/videos/breaking/india-us-trade-deal-msmes-set-to-gain-big-gaurav-vallabh-explains-who-benefits-news18-10468769.html",
+      "relevance_score": 0.91,
+      "published_date": "2026-12-15"
+    },
+    {
+      "id": 15394,
+      "title": "'One-Size-Fits-All Won't Work': PM Modi Bats For Energy Choices Based On National Needs | News18",
+      "summary": "• Prime Minister Narendra Modi made a strong case for every country to choose its own energy pathway.\n• He said national circumstances and development priorities must guide decisions on energy security.\n• PM Modi said energy security was fundamental to global economic growth and innovation, particularly amid growing international uncertainties.\n• CNN-News18 is your trusted source for breaking news, updates, and in-depth analysis from around the world.\n• Subscribe Now and join our community of informed and engaged viewers.\n• CNN-News18 is dedicated to bringing you the latest news, trends, and insights, helping you stay informed and up-to-date.",
+      "category": "Polity & Governance",
+      "source": "News18 - India",
+      "url": "https://www.news18.com/videos/india/one-size-fits-all-won-t-work-pm-modi-bats-for-energy-choices-based-on-national-needs-news18-10468881.html",
       "relevance_score": 0.91,
       "published_date": "2026-12-15"
     },
@@ -197,16 +217,6 @@
       "category": "Sports",
       "source": "India Today - India",
       "url": "https://www.indiatoday.in/sports/other-sports/story/hockey-olympic-future-in-doubt-brisbane-2032-cricket-inclusion-ioc-3062062-2026-12-15?utm_source=rss",
-      "relevance_score": 0.91,
-      "published_date": "2026-12-15"
-    },
-    {
-      "id": 15394,
-      "title": "'One-Size-Fits-All Won't Work': PM Modi Bats For Energy Choices Based On National Needs | News18",
-      "summary": "• Prime Minister Narendra Modi made a strong case for every country to choose its own energy pathway.\n• He said national circumstances and development priorities must guide decisions on energy security.\n• PM Modi said energy security was fundamental to global economic growth and innovation, particularly amid growing international uncertainties.\n• CNN-News18 is your trusted source for breaking news, updates, and in-depth analysis from around the world.\n• Subscribe Now and join our community of informed and engaged viewers.\n• CNN-News18 is dedicated to bringing you the latest news, trends, and insights, helping you stay informed and up-to-date.",
-      "category": "Polity & Governance",
-      "source": "News18 - India",
-      "url": "https://www.news18.com/videos/india/one-size-fits-all-won-t-work-pm-modi-bats-for-energy-choices-based-on-national-needs-news18-10468881.html",
       "relevance_score": 0.91,
       "published_date": "2026-12-15"
     },
@@ -19989,18 +19999,8 @@
       "url": "https://www.thehindu.com/news/cities/Hyderabad/sigma-bags-197-million-artillery-subsystems-order-from-north-american-customer/article71607064.ece",
       "relevance_score": 0.8212,
       "published_date": "2026-10-21"
-    },
-    {
-      "id": 12579,
-      "title": "China's big science bet: 15-year grants for the world's brightest young scientists",
-      "summary": "• The grants are aimed at developing China's science and technology sector.\n• They are also intended to help the country's young scientists develop their scientific knowledge.\n• The program is funded by China's state-owned universities and state-backed research institutes.\n• For more information on the grants, go to: www.china.gov.",
-      "category": "Science & Technology",
-      "source": "India Today - India",
-      "url": "https://www.indiatoday.in/education-today/news/story/china-research-grants-young-scientists-15-year-funding-no-short-term-reviews-3021962-2026-10-21?utm_source=rss",
-      "relevance_score": 0.8093,
-      "published_date": "2026-10-21"
     }
   ],
   "count": 2000,
-  "updated_at": "2026-12-15T23:47:14.471931Z"
+  "updated_at": "2026-12-16T02:45:32.456252Z"
 }
