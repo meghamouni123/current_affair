@@ -1,6 +1,16 @@
 {
   "articles": [
     {
+      "id": 15410,
+      "title": "Bill on removal of jailed PMs, Chief Ministers likely during Winter Session",
+      "summary": "• Bill will be introduced during the Winter Session of the House of Commons.\n• Bill is expected to be passed by the end of the month.\n• It would be the first step in the process of removing PMs and Chief Ministers from office.\n• The bill would also seek to remove them from office if they are found guilty of corruption.",
+      "category": "Polity & Governance",
+      "source": "India Today - India",
+      "url": "https://www.indiatoday.in/india/story/government-likely-to-bring-bill-on-removal-of-jailed-prime-minister-chief-ministers-during-winter-session-3062265-2026-12-16?utm_source=rss",
+      "relevance_score": 0.9614,
+      "published_date": "2026-12-16"
+    },
+    {
       "id": 15404,
       "title": "AI Is Changing The Job Market: Are Universities Ready For The Skills Revolution? Experts Explain",
       "summary": "• As AI continues to reshape the job market, the skills in demand are changing rapidly.\n• Dr. Mark Finlayson, Professor of Computer Science at Florida International University, and Alex Horenstein, Dean of Undergraduate Studies at the University of Miami Business School explain how universities can prepare students for this fast-changing technology landscape.\n• CNN-News18 is your trusted source for breaking news, updates, and in-depth analysis from around the world.\n• CNN-News18 is dedicated to bringing you the latest news, trends, and insights, helping you stay informed and up-to-date.\n• Follow Every Breaking Story LIVE 🔴Watch News18 LIVE 24x7: https://youtube.com/live/rfDx1HMvXbQFollow us on Google: news18.co/cn18gFollow CNN News18 on X: https://x.com/CNNnews18Follow CNN News18 on Instagram: https://www.instagram.com/cnnnews18/Follow CNN News18 on Facebook: facebook.com/cnnnews18….\n• Subscribe Now and join our community of informed and engaged viewers.",
@@ -18,6 +28,26 @@
       "source": "India Today - India",
       "url": "https://www.indiatoday.in/science/gaganyaan-mission/story/isro-tests-main-parachute-that-will-land-gaganyaan-astronauts-from-space-3062106-2026-12-16?utm_source=rss",
       "relevance_score": 0.8843,
+      "published_date": "2026-12-16"
+    },
+    {
+      "id": 15405,
+      "title": "G-20 Doral Declaration reflects Indian positions: Foreign Secretary",
+      "summary": "• G-20 Declaration reflects India's positions, Foreign Secretary says.\n• India and China to hold summit in Doral, Florida, on November 20-21.\n• India is a member of the Group of 20, which includes the United States, China, Russia and Japan.\n• India has also signed the Shanghai Cooperation Organisation (SCO) accord.",
+      "category": "International Relations",
+      "source": "The Hindu - National",
+      "url": "https://www.thehindu.com/news/national/doral-declaration-reflects-indian-positions-foreign-secretary/article71821022.ece",
+      "relevance_score": 0.8539,
+      "published_date": "2026-12-16"
+    },
+    {
+      "id": 15409,
+      "title": "Meta launches Muse AI in India, agent available on iOS and WhatsApp today",
+      "summary": "• Muse AI will be available on Android and iOS, with plans to roll out to other countries in the near future.\n• The company also plans to launch Muse AI on Facebook and Twitter in the coming months.\n• For confidential support call the Samaritans on 08457 90 90 90, visit a local Samaritans branch or click here for details.",
+      "category": "Science & Technology",
+      "source": "India Today - India",
+      "url": "https://www.indiatoday.in/technology/news/story/meta-launches-muse-ai-in-india-agent-available-on-ios-and-whatsapp-today-3062264-2026-12-16?utm_source=rss",
+      "relevance_score": 0.8353,
       "published_date": "2026-12-16"
     },
     {
@@ -61,22 +91,22 @@
       "published_date": "2026-12-15"
     },
     {
-      "id": 15403,
-      "title": "Hockey in danger of being axed from 2032 Olympics, T20 cricket could be included",
-      "summary": "• Hockey in danger of being axed from 2032 Olympics.\n• T20 cricket could be included in the Games for the first time in 2032.\n• Hockey could be axed for first time since 1988 in Seoul, South Korea.\n• Olympic Games to be held in Seoul from 2031 to 2032 in South Korea, Japan and Korea.\n• The Games will be held on the island of Sakhalin in the Pacific Ocean.",
-      "category": "Sports",
-      "source": "Indian Express - Sports",
-      "url": "https://indianexpress.com/article/sports/hockey/hockey-danger-axed-2032-olympics-t20-cricket-included-11007342/",
-      "relevance_score": 0.94,
-      "published_date": "2026-12-15"
-    },
-    {
       "id": 15378,
       "title": "Bihar Congress-RJD Split? Rajesh Ram Moves To End Alliance As Prashant Kishor Emerges | News18",
       "summary": "• The rift follows the controversy over three RJD MPs voting in favour of the delimitation-related Bills in Parliament.\n• The disagreement has raised questions about ideological differences, political trust and the future of the Mahagathbandhan.\n• Bihar Congress president Rajesh Ram and state leaders have pushed for a formal review of the partnership, with the final decision resting with the party’s central leadership in Delhi.\n• A major political shift could be unfolding in Bihar as the Congress moves towards ending its long-standing alliance with the Rashtriya Janata Dal (RJD).",
       "category": "Polity & Governance",
       "source": "News18 - India",
       "url": "https://www.news18.com/videos/breaking-news/bihar-congress-rjd-split-rajesh-ram-moves-to-end-alliance-as-prashant-kishor-emerges-news18-10468576.html",
+      "relevance_score": 0.94,
+      "published_date": "2026-12-15"
+    },
+    {
+      "id": 15403,
+      "title": "Hockey in danger of being axed from 2032 Olympics, T20 cricket could be included",
+      "summary": "• Hockey in danger of being axed from 2032 Olympics.\n• T20 cricket could be included in the Games for the first time in 2032.\n• Hockey could be axed for first time since 1988 in Seoul, South Korea.\n• Olympic Games to be held in Seoul from 2031 to 2032 in South Korea, Japan and Korea.\n• The Games will be held on the island of Sakhalin in the Pacific Ocean.",
+      "category": "Sports",
+      "source": "Indian Express - Sports",
+      "url": "https://indianexpress.com/article/sports/hockey/hockey-danger-axed-2032-olympics-t20-cricket-included-11007342/",
       "relevance_score": 0.94,
       "published_date": "2026-12-15"
     },
@@ -111,26 +141,6 @@
       "published_date": "2026-12-15"
     },
     {
-      "id": 15342,
-      "title": "Sergio Gor: The Enthusiastic Champion Of India-US Interim Bilateral Trade Agreement",
-      "summary": "• Gor: India and the U.S. signed an interim trade agreement on July 1, 2014.\n• Gor says the deal will be in place for the duration of the current US-India trade talks.\n• He says it will include a number of areas of commerce between the two countries.",
-      "category": "International Relations",
-      "source": "News18 - India",
-      "url": "https://www.news18.com/world/sergio-gor-the-enthusiastic-champion-of-india-us-interim-bilateral-trade-agreement-ws-klrt-10467559.html",
-      "relevance_score": 0.91,
-      "published_date": "2026-12-15"
-    },
-    {
-      "id": 15340,
-      "title": "Cuba in talks with RBI to explore UPI, banking connectivity",
-      "summary": "• UPI is a unit of the Indian Reserve Bank of India (RBI) It is the world's second-largest bank, with a market share of more than 60 per cent.\n• It is based in Mumbai, India's financial capital.\n• It was established in 1950 and has a network of 1.2 billion customers.\n• It also has its own branch in Havana, Cuba.",
-      "category": "Economy & Banking",
-      "source": "LiveMint - News",
-      "url": "https://www.livemint.com/news/cuba-in-talks-with-rbi-to-link-banking-systems-explore-india-upi-11797305013179.html",
-      "relevance_score": 0.91,
-      "published_date": "2026-12-15"
-    },
-    {
       "id": 15331,
       "title": "SC lists plea against constitutional amendment, new delimitation law on January 6",
       "summary": "• SC lists plea for constitutional amendment and new delineation law on Jan.\n• 6 to be heard by the Supreme Court on January 7.\n• The court will also hear a petition against the law on the issue on January 8.\n• The petition will be heard on January 9 and 10 in the SC and the Court of Appeal on January 11.",
@@ -151,22 +161,22 @@
       "published_date": "2026-12-15"
     },
     {
+      "id": 15351,
+      "title": "Moody’s Economist on India-US Trade Deal: Big Win or Too Soon to Celebrate? | Tariffs | Trump",
+      "summary": "• India and the United States have announced the substantial conclusion of negotiations for an interim bilateral trade agreement.\n• But has India secured meaningful concessions to protect its critical sectors — and is this a major win for New Delhi, or too soon to celebrate?Brendan La Cerda, Senior Economist at Moody’s Analytics, joins CNN-News18 LIVE to decode the agreement, assess its economic implications and examine what….\n• The agreement also outlines tariff advantages for labour-intensive sectors such as textiles, apparel, leather, footwear, gems and jewellery, along with provisions covering pharmaceuticals, auto parts, aircraft components and advanced technology.But questions remain.\n• N18oc_breaking-news n18oc_india CNN-News18 is your trusted source for breaking news, updates, and in-depth analysis from around the world.\n• CNN-News18 is dedicated to bringing you the latest news, trends, and insights, helping you stay informed and up-to-date.\n• Follow Every Breaking Story LIVE 🔴Watch News18 LIVE 24x7: https://youtube.com/live/rfDx1HMvXbQFollow us on Google: news18.co/cn18gFollow CNN News18 on X: https://x.com/CNNnews18Follow CNN News18 on Instagram: https://www.instagram.com/cnnnews18/Follow CNN News18 on Facebook: facebook.com/cnnnews18….",
+      "category": "International Relations",
+      "source": "News18 - India",
+      "url": "https://www.news18.com/videos/breaking-news/moody-s-economist-on-india-us-trade-deal-big-win-or-too-soon-to-celebrate-tariffs-trump-10467823.html",
+      "relevance_score": 0.91,
+      "published_date": "2026-12-15"
+    },
+    {
       "id": 15375,
       "title": "Hockey on notice for 2032 Brisbane Olympics, cricket could be included",
       "summary": "• Cricket could be one of the sports to be included in the 2032 Olympics in Brisbane.\n• Hockey could also be included as part of the Games in Brisbane for the first time in 2032.\n• Hockey has been in talks with the city for the last 20 years to be part of it.\n• The Olympic Games will be held in Brisbane every four years from 2032 to 2030.",
       "category": "Sports",
       "source": "India Today - India",
       "url": "https://www.indiatoday.in/sports/other-sports/story/hockey-olympic-future-in-doubt-brisbane-2032-cricket-inclusion-ioc-3062062-2026-12-15?utm_source=rss",
-      "relevance_score": 0.91,
-      "published_date": "2026-12-15"
-    },
-    {
-      "id": 15358,
-      "title": "With LA Olympics approaching, eye on young talent at National Women’s Hockey Championships",
-      "summary": "• National Women's Hockey Championships take place in Las Vegas, Nevada, this weekend and Sunday.\n• Women's hockey is a major sport in the U.S. and has been a major part of the Olympic Games since 1988 in Seoul, South Korea.\n• It is also a major event in the world of women's hockey.",
-      "category": "Sports",
-      "source": "Sportstar",
-      "url": "https://sportstar.thehindu.com/other-sports/la-olympics-young-talent-national-womens-hockey-championships/article71817920.ece",
       "relevance_score": 0.91,
       "published_date": "2026-12-15"
     },
@@ -221,22 +231,42 @@
       "published_date": "2026-12-15"
     },
     {
-      "id": 15351,
-      "title": "Moody’s Economist on India-US Trade Deal: Big Win or Too Soon to Celebrate? | Tariffs | Trump",
-      "summary": "• India and the United States have announced the substantial conclusion of negotiations for an interim bilateral trade agreement.\n• But has India secured meaningful concessions to protect its critical sectors — and is this a major win for New Delhi, or too soon to celebrate?Brendan La Cerda, Senior Economist at Moody’s Analytics, joins CNN-News18 LIVE to decode the agreement, assess its economic implications and examine what….\n• The agreement also outlines tariff advantages for labour-intensive sectors such as textiles, apparel, leather, footwear, gems and jewellery, along with provisions covering pharmaceuticals, auto parts, aircraft components and advanced technology.But questions remain.\n• N18oc_breaking-news n18oc_india CNN-News18 is your trusted source for breaking news, updates, and in-depth analysis from around the world.\n• CNN-News18 is dedicated to bringing you the latest news, trends, and insights, helping you stay informed and up-to-date.\n• Follow Every Breaking Story LIVE 🔴Watch News18 LIVE 24x7: https://youtube.com/live/rfDx1HMvXbQFollow us on Google: news18.co/cn18gFollow CNN News18 on X: https://x.com/CNNnews18Follow CNN News18 on Instagram: https://www.instagram.com/cnnnews18/Follow CNN News18 on Facebook: facebook.com/cnnnews18….",
-      "category": "International Relations",
-      "source": "News18 - India",
-      "url": "https://www.news18.com/videos/breaking-news/moody-s-economist-on-india-us-trade-deal-big-win-or-too-soon-to-celebrate-tariffs-trump-10467823.html",
-      "relevance_score": 0.91,
-      "published_date": "2026-12-15"
-    },
-    {
       "id": 15382,
       "title": "Hockey, Cricket not guaranteed a spot at Brisbane 2032 Olympics",
       "summary": "• Hockey, Cricket will not be able to compete for a place at the Games in 2032.\n• Hockey and Cricket will be competing at the Olympics for the first time in Brisbane.\n• Cricket has not been able to qualify for the last two Olympics.",
       "category": "Sports",
       "source": "Sportstar",
       "url": "https://sportstar.thehindu.com/other-sports/hockey-cricket-missing-brisbane-2032-olympics-ioc-first-38-recommended-sports/article71819416.ece",
+      "relevance_score": 0.91,
+      "published_date": "2026-12-15"
+    },
+    {
+      "id": 15342,
+      "title": "Sergio Gor: The Enthusiastic Champion Of India-US Interim Bilateral Trade Agreement",
+      "summary": "• Gor: India and the U.S. signed an interim trade agreement on July 1, 2014.\n• Gor says the deal will be in place for the duration of the current US-India trade talks.\n• He says it will include a number of areas of commerce between the two countries.",
+      "category": "International Relations",
+      "source": "News18 - India",
+      "url": "https://www.news18.com/world/sergio-gor-the-enthusiastic-champion-of-india-us-interim-bilateral-trade-agreement-ws-klrt-10467559.html",
+      "relevance_score": 0.91,
+      "published_date": "2026-12-15"
+    },
+    {
+      "id": 15340,
+      "title": "Cuba in talks with RBI to explore UPI, banking connectivity",
+      "summary": "• UPI is a unit of the Indian Reserve Bank of India (RBI) It is the world's second-largest bank, with a market share of more than 60 per cent.\n• It is based in Mumbai, India's financial capital.\n• It was established in 1950 and has a network of 1.2 billion customers.\n• It also has its own branch in Havana, Cuba.",
+      "category": "Economy & Banking",
+      "source": "LiveMint - News",
+      "url": "https://www.livemint.com/news/cuba-in-talks-with-rbi-to-link-banking-systems-explore-india-upi-11797305013179.html",
+      "relevance_score": 0.91,
+      "published_date": "2026-12-15"
+    },
+    {
+      "id": 15358,
+      "title": "With LA Olympics approaching, eye on young talent at National Women’s Hockey Championships",
+      "summary": "• National Women's Hockey Championships take place in Las Vegas, Nevada, this weekend and Sunday.\n• Women's hockey is a major sport in the U.S. and has been a major part of the Olympic Games since 1988 in Seoul, South Korea.\n• It is also a major event in the world of women's hockey.",
+      "category": "Sports",
+      "source": "Sportstar",
+      "url": "https://sportstar.thehindu.com/other-sports/la-olympics-young-talent-national-womens-hockey-championships/article71817920.ece",
       "relevance_score": 0.91,
       "published_date": "2026-12-15"
     },
@@ -19969,38 +19999,8 @@
       "url": "https://www.thehindu.com/news/national/west-bengal/attacks-continue-on-left-partiesbook-stalls-across-west-bengal/article71607756.ece",
       "relevance_score": 0.8547,
       "published_date": "2026-10-21"
-    },
-    {
-      "id": 12586,
-      "title": "Pranavi will look to carry her Asian Games confidence at the Indian Open golf",
-      "summary": "• She will be aiming to win her first major title since winning gold at the 2010 Asian Games in Guangzhou, China.\n• She has won two gold medals at the Asian Games and two silver medals at other major tournaments in her career.\n• She is a four-time Asian Games gold medalist.\n• She also won a gold medal at the Commonwealth Games in Delhi in 2010.",
-      "category": "Sports",
-      "source": "The Hindu - Sport",
-      "url": "https://www.thehindu.com/sport/pranavi-will-look-to-carry-her-asian-games-confidence-at-the-indian-open-golf/article71607615.ece",
-      "relevance_score": 0.8513,
-      "published_date": "2026-10-21"
-    },
-    {
-      "id": 12560,
-      "title": "Rupee gains 29 paise against dollar in early trade, but crude prices limit gains",
-      "summary": "• Rupee rises against dollar by 29 paisas against the US dollar in the first hour of trade.\n• Oil prices also rise, limiting rupee's gains against the U.S. dollar and the euro in the early hours of the morning.\n• Click here to read the full story on the Indian Rupee.",
-      "category": "Economy & Banking",
-      "source": "Times of India - Business",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/rupee-gains-29-paise-against-dollar-in-early-trade-but-crude-prices-limit-gains/articleshow/135082744.cms",
-      "relevance_score": 0.8508,
-      "published_date": "2026-10-21"
-    },
-    {
-      "id": 12605,
-      "title": "Yamuna cleanup in 2.5 years? Amit Shah to Launch massive Rs 8,941-crore project – here is the blueprint",
-      "summary": "• Amit Shah: Yamuna will be cleaned up in two years, not two decades as claimed by some.\n• He will launch a massive project to clean the Yamuna in a phased manner.\n• The project is expected to cost around Rs 8.941 crore.",
-      "category": "Science & Technology",
-      "source": "Zee News - India",
-      "url": "https://zeenews.india.com/india/yamuna-cleanup-in-2-5-years-amit-shah-to-launch-massive-rs-8941-crore-project-here-is-the-blueprint-3076820.html",
-      "relevance_score": 0.8421,
-      "published_date": "2026-10-21"
     }
   ],
   "count": 2000,
-  "updated_at": "2026-12-16T05:01:25.443294Z"
+  "updated_at": "2026-12-16T06:23:39.579025Z"
 }
