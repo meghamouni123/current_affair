@@ -1,6 +1,16 @@
 {
   "articles": [
     {
+      "id": 15514,
+      "title": "PM Modi's Big Trade Wins: US, Canada, EU Deals | Jobs, Exports & India's Growth | Trade Deals | News",
+      "summary": "• Prime Minister Narendra Modi returns to India after a high-stakes diplomatic tour.\n• Three major trade breakthroughs putting India's global economic ambitions in the spotlight.\n• India is looking to expand its global trade footprint and unlock new economic opportunities.\n• We decode the key developments and examine their potential impact on Indian businesses, exporters, manufacturers, investors and the country's workforce.\n• From the India-US trade agreement to the India-Canada Comprehensive Economic Partnership Agreement (CEPA) and the landmark India-EU Free Trade Agreement (FTA), India is looking to expand its global trade footprint and unlock new economic opportunities.But what do these agreements actually mean for….\n• CNN-News18 is dedicated to bringing you the latest news, trends, and insights, helping you stay informed and up-to-date.",
+      "category": "International Relations",
+      "source": "News18 - India",
+      "url": "https://www.news18.com/videos/india/pm-modi-s-big-trade-wins-us-canada-eu-deals-jobs-exports-india-s-growth-trade-deals-news-10472535.html",
+      "relevance_score": 0.91,
+      "published_date": "2026-12-18"
+    },
+    {
       "id": 15480,
       "title": "IIITDM Kurnool completes AICTE-QIP-PG Programme on Drone Technology",
       "summary": "• IIITDM completes programme to develop drone technology in India.\n• The programme is aimed at developing drone technology for use in the military, police and civilian sectors.\n• The project is funded by the Indian Institutes of Technology (IITs) and the Indian National Science Foundation (INF).",
@@ -348,6 +358,16 @@
       "source": "Hindustan Times - India",
       "url": "https://www.hindustantimes.com/india-news/indigenous-it-platform-for-civil-aviation-likely-101797450948302.html",
       "relevance_score": 0.8071,
+      "published_date": "2026-12-17"
+    },
+    {
+      "id": 15513,
+      "title": "NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control",
+      "summary": "• Moon Base to be built on surface of the moon.\n• Mission control will be based on the Apollo 11 lunar module.\n• Mission Control will be located on the lunar surface, with a lunar base on the moon's surface.\n• The Moon Base will have its own version of the Earth- Moon system.",
+      "category": "Science & Technology",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control/",
+      "relevance_score": 0.8004,
       "published_date": "2026-12-17"
     },
     {
@@ -19979,28 +19999,8 @@
       "url": "https://zeenews.india.com/india/om-birla-cec-gyanesh-kumar-removal-parliamentary-procedure-3076912.html",
       "relevance_score": 0.9442,
       "published_date": "2026-10-23"
-    },
-    {
-      "id": 12659,
-      "title": "India, Poland pledge to deepen ties in defence, nuclear energy",
-      "summary": "• India and Poland have been at odds for years over the use of Poland's nuclear power station.\n• The two countries have a long-standing friendship and a close military relationship.\n• They also have a close relationship with each other on the continent of Europe and in the Asia-Pacific region.\n• Click here for more on the India-Poland relationship.",
-      "category": "International Relations",
-      "source": "Hindustan Times - India",
-      "url": "https://www.hindustantimes.com/india-news/india-poland-pledge-to-deepen-ties-in-defence-nuclear-energy-101792695870350.html",
-      "relevance_score": 0.9194,
-      "published_date": "2026-10-23"
-    },
-    {
-      "id": 12692,
-      "title": "AI, Smartphones And Mobility: Global Tech Leaders Discuss India's Next Growth Phase At NDTV World Summit",
-      "summary": "• India is one of the fastest growing economies in the world, according to a recent report.\n• The country is home to some of the world's biggest tech companies, including Google, Facebook, Apple and Samsung.\n• The report says India has the potential to become a major player in the field of artificial intelligence.",
-      "category": "Science & Technology",
-      "source": "NDTV - India",
-      "url": "https://www.ndtv.com/world-news/ndtv-world-summit-2026-indias-next-tech-push-from-smartphone-manufacturing-to-ai-and-homegrown-innovation-12225118#publisher=newsstand",
-      "relevance_score": 0.9107,
-      "published_date": "2026-10-23"
     }
   ],
   "count": 2000,
-  "updated_at": "2026-12-17T20:21:37.287313Z"
+  "updated_at": "2026-12-18T04:35:37.715549Z"
 }
