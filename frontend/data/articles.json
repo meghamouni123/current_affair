@@ -1,6 +1,86 @@
 {
   "articles": [
     {
+      "id": 16072,
+      "title": "5 IIT Bhilai researchers develop glowing material to track medicines inside the body",
+      "summary": "• IIT-Bhilai team develops glowing material that can track medicines in the body to track their effects.\n• Researchers from IITs in Delhi and Mumbai developed the material.\n• Scientists from the Indian Institute of Technology, Delhi, came up with the idea.\n• Scientists at IIT Delhi and IIT Mumbai created the glowing material.",
+      "category": "Science & Technology",
+      "source": "India Today - India",
+      "url": "https://www.indiatoday.in/education-today/news/story/iit-bhilai-researchers-develop-smart-material-to-protect-medicines-from-stomach-acid-3072999-2027-01-01?utm_source=rss",
+      "relevance_score": 0.9558,
+      "published_date": "2027-01-01"
+    },
+    {
+      "id": 16063,
+      "title": "Railways (Amendment) Act gets presidential assent",
+      "summary": "• Railways Act is an amendment to the Railways and Public Transport Act, 1956.\n• The Act was passed by the Indian parliament in 1956.\n• It was signed by President Indira Gandhi on May 31, 1957.\n• The bill was passed with a majority of votes in the House of Representatives and the Senate.\n• It has now been signed into law by President Obama.",
+      "category": "Polity & Governance",
+      "source": "The Hindu - National",
+      "url": "https://www.thehindu.com/news/national/railways-amendment-act-gets-presidential-assent/article71877824.ece",
+      "relevance_score": 0.9307,
+      "published_date": "2027-01-01"
+    },
+    {
+      "id": 16071,
+      "title": "India’s corporate bond market looks beyond top-rated borrowers",
+      "summary": "• The country has been one of the fastest growing bond markets in the world in recent years.\n• It is home to some of the world's biggest banks, including Standard Chartered, CIMB and IDBI.\n• It also has some of Asia's biggest investment banks, such as State Bank of India and Axis Bank.",
+      "category": "Economy & Banking",
+      "source": "LiveMint - News",
+      "url": "https://www.livemint.com/news/indias-corporate-bond-market-looks-beyond-top-rated-borrowers-11798703431899.html",
+      "relevance_score": 0.926,
+      "published_date": "2027-01-01"
+    },
+    {
+      "id": 16073,
+      "title": "Himanta Biswa Sarma Targets Akhilesh Yadav With Aurangzeb Jibe Ahead Of UP Polls | News18",
+      "summary": "• Assam Chief Minister Himanta Biswa Sarma compares Akhilesh Yadav to Mughal emperor Aurangzeb.\n• Comments have added a fresh edge to the political confrontation ahead of Uttar Pradesh elections.\n• Sarma's attack has opened another chapter in the war of words between political leaders.\n• The latest remarks put Yadav in the spotlight as political rhetoric intensifies ahead of the electoral contest.\n• The political exchange ahead of the Uttar Pradesh polls has taken a sharper turn, with Assam Chief Minister Himanta Biswa Sarma launching a pointed attack on Samajwadi Party chief Akhilesh Yadav.Sarma compared Akhilesh Yadav to Mughal emperor Aurangzeb and made remarks about his political rise and….\n• N18oc_BreakingNewsn18oc_IndiaCNN-News18 is your trusted source for breaking news, updates, and in-depth analysis from around the world.",
+      "category": "State News",
+      "source": "News18 - India",
+      "url": "https://www.news18.com/videos/breakingnews/himanta-biswa-sarma-targets-akhilesh-yadav-with-aurangzeb-jibe-ahead-of-up-polls-news18-10491357.html",
+      "relevance_score": 0.91,
+      "published_date": "2027-01-01"
+    },
+    {
+      "id": 16074,
+      "title": "Dense Fog Grips Delhi, Punjab, Haryana On New Year's Day; IMD Predicts Rain, Snow In Hills From January 2",
+      "summary": "• IMD predicts snow, rain in Delhi and Punjab from January 2 to January 8.\n• Delhi to be hit by heavy snowfall, heavy rain and fog on January 1-2.\n• Delhi-Punjab-Haryana-Delhi: Heavy rain, snow, heavy fog expected on New Year Day.",
+      "category": "State News",
+      "source": "News18 - India",
+      "url": "https://www.news18.com/cities/new-delhi-news/dense-fog-grips-delhi-punjab-haryana-on-new-years-day-imd-predicts-rain-snow-in-hills-from-january-2-ws-l-10491240.html",
+      "relevance_score": 0.91,
+      "published_date": "2027-01-01"
+    },
+    {
+      "id": 16064,
+      "title": "President gives assent to National Anti-Doping (Amendment) Bill; supply of PEDs criminalised",
+      "summary": "• Supply of PEDs criminalised; supply of banned substances also criminalised.\n• Bill is aimed at curbing the use of banned performance-enhancing drugs in the sport.\n• The bill will come into force on January 1, 2015.\n• It will also criminalise the supply of prohibited substances and substances of anabolic steroids.",
+      "category": "Polity & Governance",
+      "source": "The Hindu - National",
+      "url": "https://www.thehindu.com/news/national/president-gives-assent-to-national-anti-doping-amendment-bill-supply-of-peds-criminalised/article71878956.ece",
+      "relevance_score": 0.8576,
+      "published_date": "2027-01-01"
+    },
+    {
+      "id": 16065,
+      "title": "Turkey expects U.S. to start lifting sanctions, restrictions as Russian-made S-400s removed",
+      "summary": "• Turkey has been targeted by Russia for its alleged involvement in the Syrian civil war.\n• Turkey also has been accused of supporting Syrian President Bashar al-Assad's regime in the past.\n• The Turkish government has accused Russia of supporting the Syrian government in the fight against the Islamic State group in the Middle East.",
+      "category": "International Relations",
+      "source": "The Hindu - International",
+      "url": "https://www.thehindu.com/news/international/turkey-expects-us-to-start-lifting-sanctions-restrictions-as-russian-made-s-400s-removed/article71878823.ece",
+      "relevance_score": 0.8228,
+      "published_date": "2027-01-01"
+    },
+    {
+      "id": 16067,
+      "title": "New RBI rules from January 1: Key changes for bank customers and borrowers",
+      "summary": "• New rules come into effect on January 1, with immediate effect on all banks and financial institutions.\n• The new rules are expected to be implemented by the Reserve Bank of India on Jan.\n• The changes will apply to banks across the country, as well as to individual banks and insurance companies.\n• For more information on the new rules, go to: www.rbi.gov.uk.",
+      "category": "Economy & Banking",
+      "source": "The Hindu - Business",
+      "url": "https://www.thehindu.com/business/Economy/new-rbi-rules-from-january-1-key-changes-for-bank-customers-and-borrowers/article71877827.ece",
+      "relevance_score": 0.974,
+      "published_date": "2026-12-31"
+    },
+    {
       "id": 16054,
       "title": "JNTUA V-C conferred with National Technological University Promotion Award",
       "summary": "• JNTUA is a private university based in Beijing, China.\n• The university was founded by the Chinese government in 1966.\n• It is one of the largest private universities in the world, with more than 1,000 students and faculty members.\n• For confidential support, call the Samaritans on 08457 90 90 90 or visit a local Samaritans branch, see www.samaritans.org.",
@@ -131,6 +211,16 @@
       "published_date": "2026-12-31"
     },
     {
+      "id": 16069,
+      "title": "16 world championship medallists to feature in PWL",
+      "summary": "• 16 of the world's top 16 medalists have been selected to play in the PWL so far.\n• They include four gold medalists, two silver medalists and two bronze medalists.\n• The event will take place in London in May and June this year.\n• Click here for more information on PWL and to sign up to play.",
+      "category": "Sports",
+      "source": "The Hindu - Sport",
+      "url": "https://www.thehindu.com/sport/16-world-championship-medallists-to-feature-in-pwl/article71877753.ece",
+      "relevance_score": 0.8368,
+      "published_date": "2026-12-31"
+    },
+    {
       "id": 16057,
       "title": "Sportstar Wrap 2026: Your Crowning Moment — Spain at FIFA World Cup",
       "summary": "• Spain vs. USA in the quarter-finals, semi-finals and final of the 2014 World Cup in Brazil.\n• Spain v Argentina in the semi-final, the final and the final in Rio de Janeiro.\n• Argentina vs. Spain in the final, Brazil vs. Colombia in the semifinal and final.",
@@ -221,22 +311,22 @@
       "published_date": "2026-12-30"
     },
     {
-      "id": 16009,
-      "title": "Parliament Winter Session 2026 Highlights: Lok Sabha, Rajya Sabha Adjourned Sine Die, Winter Session Records 141% Productivity",
-      "summary": "• Parliament's Winter Session in 2026 saw a record 141% productivity.\n• The Winter Session lasted from December 25 to March 31, 2026.\n• It was the first Winter Session to be held in the UK.",
-      "category": "Polity & Governance",
-      "source": "NDTV - India",
-      "url": "https://www.ndtv.com/india-news/parliament-winter-session-live-final-day-key-bills-bjp-congress-row-last-day-of-parliament-winter-session-today-lok-sabha-to-take-up-tobacco-bill-12528766#publisher=newsstand",
-      "relevance_score": 0.91,
-      "published_date": "2026-12-30"
-    },
-    {
       "id": 16028,
       "title": "BJP vs Akhilesh-Rahul Alliance | Muslim and Women Voters Become Key Battleground | The Right Stand",
       "summary": "• The political battle for Uttar Pradesh’s 2027 Assembly elections is increasingly focusing on two important voter constituencies: women and minority communities.\n• With more than 7.2 crore women voters in the state, the BJP and the Samajwadi Party-Congress alliance are sharpening their outreach strategies.\n• The BJP government led by Chief Minister Yogi Adityanath is preparing a women-focused financial assistance push.\n• -right-stand n18oc_indiaCNN-News18 is your trusted source for breaking news, updates, and in-depth analysis from around the world.\n• CNN-News18 is dedicated to bringing you the latest news, trends, and insights, helping you stay informed and up-to-date.\n• Follow Every Breaking Story LIVE 🔴Watch News18 LIVE 24x7: https://youtube.com/live/rfDx1HMvXbQFollow us on Google: news18.co/cn18gFollow CNN News18 on X: https://x.com/CNNnews18Follow CNN News18 on Instagram: https://www.instagram.com/cnnnews18/Follow CNN News18 on Facebook: facebook.com/cnnnews18….",
       "category": "State News",
       "source": "News18 - India",
       "url": "https://www.news18.com/videos/the-right-stand/bjp-vs-akhilesh-rahul-alliance-muslim-and-women-voters-become-key-battleground-the-right-stand-10489704.html",
+      "relevance_score": 0.91,
+      "published_date": "2026-12-30"
+    },
+    {
+      "id": 16009,
+      "title": "Parliament Winter Session 2026 Highlights: Lok Sabha, Rajya Sabha Adjourned Sine Die, Winter Session Records 141% Productivity",
+      "summary": "• Parliament's Winter Session in 2026 saw a record 141% productivity.\n• The Winter Session lasted from December 25 to March 31, 2026.\n• It was the first Winter Session to be held in the UK.",
+      "category": "Polity & Governance",
+      "source": "NDTV - India",
+      "url": "https://www.ndtv.com/india-news/parliament-winter-session-live-final-day-key-bills-bjp-congress-row-last-day-of-parliament-winter-session-today-lok-sabha-to-take-up-tobacco-bill-12528766#publisher=newsstand",
       "relevance_score": 0.91,
       "published_date": "2026-12-30"
     },
@@ -19909,98 +19999,8 @@
       "url": "https://www.thehindu.com/sci-tech/technology/openai-launches-gpt-6-cyber-with-critical-cybersecurity-rating/article71672703.ece",
       "relevance_score": 0.9315,
       "published_date": "2026-11-06"
-    },
-    {
-      "id": 13306,
-      "title": "₹85,000 Brain-Tracking Device: Scientific Breakthrough Or Wellness Scam? | The 5 PM Brief",
-      "summary": "• Deepinder Goyal's Temple wearable, priced at ₹85,000, has triggered a major debate over the science behind expensive health-tech products.\n• Temple is designed to monitor physiological signals associated with cerebral blood flow.\n• Doctors and medical experts have raised questions about whether a sensor placed near the temple can accurately represent blood circulation across the brain.\n• N18oc_the-5PM-brief n18oc_india CNN-News18 is your trusted source for breaking news, updates, and in-depth analysis from around the world.\n• CNN-News18 is dedicated to bringing you the latest news, trends, and insights, helping you stay informed and up-to-date.\n• Follow Every Breaking Story LIVE 🔴Watch News18 LIVE 24x7: https://youtube.com/live/rfDx1HMvXbQFollow us on Google: news18.co/cn18gFollow CNN News18 on X: https://x.com/CNNnews18Follow CNN News18 on Instagram: https://www.instagram.com/cnnnews18/Follow CNN News18 on Facebook: facebook.com/cnnnews18….",
-      "category": "Science & Technology",
-      "source": "News18 - India",
-      "url": "https://www.news18.com/videos/the-5pm-brief/85-000-brain-tracking-device-scientific-breakthrough-or-wellness-scam-the-5-pm-brief-10415911.html",
-      "relevance_score": 0.9239,
-      "published_date": "2026-11-06"
-    },
-    {
-      "id": 13304,
-      "title": "No engineers, no workshop: 17-year-old Gurgaon boy builds Rs 1 lakh solar vehicle",
-      "summary": "• I just want to make a solar car' He says he has no idea how to build a solar vehicle, so he decided to make his own.\n• He said: 'It's not like I have a workshop or anything like that.\n• It's just that I wanted to do it'.",
-      "category": "Science & Technology",
-      "source": "India Today - India",
-      "url": "https://www.indiatoday.in/education-today/featurephilia/story/17-year-old-gurugram-student-builds-solar-vehicle-that-runs-at-13-paise-per-km-heres-how-3032730-2026-11-06?utm_source=rss",
-      "relevance_score": 0.9102,
-      "published_date": "2026-11-06"
-    },
-    {
-      "id": 13296,
-      "title": "Sensex Jumps Over 500 Points, Nifty Reclaims 24,650 Despite Global Rout; Rally Extends To 7th Day",
-      "summary": "• The domestic equity markets extended their recovery, November 6, with the Sensex jumping more than 500 points and the Nifty reclaiming the 24,650 mark.\n• The rally remained uneven, as persistent selling in midcap and smallcap stocks indicated that investors were still cautious after the recent six-session surge.\n• Buying in select large-cap stocks, particularly information technology shares, helped the frontline indices move higher.",
-      "category": "Economy & Banking",
-      "source": "News18 - India",
-      "url": "https://www.news18.com/videos/india/sensex-jumps-over-500-points-nifty-reclaims-24-650-despite-global-rout-rally-extends-to-7th-day-10415347.html",
-      "relevance_score": 0.91,
-      "published_date": "2026-11-06"
-    },
-    {
-      "id": 13311,
-      "title": "PM Modi meets Suryakumar Yadav ahead of Diwali, holds T20 World Cup medal",
-      "summary": "• Yadav is a former India T20 captain who won a gold medal at the World T20 Cup in South Africa.\n• PM Modi also met Surya Kumar Yadav on the sidelines of the World Cup final in New Zealand in 2010.\n• Modi is also expected to visit the state later this week.",
-      "category": "Sports",
-      "source": "India Today - India",
-      "url": "https://www.indiatoday.in/sports/cricket/story/pm-narendra-modi-meets-suryakumar-yadav-t20-world-cup-medal-diwali-3033706-2026-11-06?utm_source=rss",
-      "relevance_score": 0.91,
-      "published_date": "2026-11-06"
-    },
-    {
-      "id": 13295,
-      "title": "China’s Type 004, the world’s largest aircraft carrier, may be nuclear-powered; launch likely in 2027 | Details",
-      "summary": "• Launch likely in 2027, according to Chinese state news agency Xinhua.\n• China has been developing Type 003 for more than a decade.\n• It is expected to be the world’s largest carrier, with a range of more than 1,000 nautical miles (1,600 kilometers).",
-      "category": "Science & Technology",
-      "source": "LiveMint - News",
-      "url": "https://www.livemint.com/news/world/chinas-type-004-the-world-s-largest-aircraft-carrier-may-be-nuclear-powered-launch-likely-in-2027-details-11793950672401.html",
-      "relevance_score": 0.9081,
-      "published_date": "2026-11-06"
-    },
-    {
-      "id": 13515,
-      "title": "Eisenkot gets mandate to form Israel’s government: 3 scenarios, and Netanyahu’s options",
-      "summary": "• Eisenkot is expected to be in charge of Israel's foreign policy for the rest of the year.\n• He is also expected to play a key role in forming Israel's next government.\n• He was appointed to the post by Prime Minister Benjamin Netanyahu last week.\n• He has been in charge since Netanyahu took office in May.",
-      "category": "Polity & Governance",
-      "source": "Indian Express - Explained",
-      "url": "https://indianexpress.com/article/explained/explained-global/israel-government-formation-gadi-eisenkot-netanyahu-coalition-scenarios-10953119/",
-      "relevance_score": 0.9034,
-      "published_date": "2026-11-06"
-    },
-    {
-      "id": 13293,
-      "title": "Ai+ Smartphone to increase smartphone prices by up to ₹3,000",
-      "summary": "• The move is expected to increase prices by as much as $1,000 to $2,000 for the most popular handsets.\n• Ai+ is owned by Chinese smartphone giant LeEco, which also sells the Oppo and Vivo line of phones.\n• The price increase will take place over the next two months.",
-      "category": "Science & Technology",
-      "source": "The Hindu - Technology",
-      "url": "https://www.thehindu.com/sci-tech/technology/gadgets/ai-smartphone-to-increase-smartphone-prices-by-up-to-3000/article71674050.ece",
-      "relevance_score": 0.8916,
-      "published_date": "2026-11-06"
-    },
-    {
-      "id": 13302,
-      "title": "Pro Kabaddi League to give 2026 season a miss",
-      "summary": "• Pro KabaddI League will not play in 2026 due to financial reasons.\n• Kolkata-based league has been in existence since 2003.\n• It is one of the most successful kabaddi leagues in the world.\n• It has won more than 100 titles and won the Champions League in 2011 and 2012.\n• It also won the World Cup in 2012 and 2013.",
-      "category": "Sports",
-      "source": "Hindustan Times - Sports",
-      "url": "https://www.hindustantimes.com/sports/others/pro-kabaddi-league-to-give-2026-season-a-miss-101793961707525.html",
-      "relevance_score": 0.8893,
-      "published_date": "2026-11-06"
-    },
-    {
-      "id": 13313,
-      "title": "FIFA World Cup 2030: Spain opposition leader threatens withdrawal if Morocco hosts final",
-      "summary": "• Morocco will host the World Cup in 2030 if it is successful in hosting the tournament.\n• Morocco has won the tournament twice in the past, in 1958 and 1986.\n• Spain has won just once in the last five World Cup finals, in 1986.\n• Morocco won the final in 1986, and won the semi-final in 1998.",
-      "category": "Sports",
-      "source": "Sportstar",
-      "url": "https://sportstar.thehindu.com/football/fifa-world-cup-2030-spain-withdraw-host-morocco-final-leader-feijoo-latest/article71676039.ece",
-      "relevance_score": 0.8881,
-      "published_date": "2026-11-06"
     }
   ],
   "count": 2000,
-  "updated_at": "2026-12-31T21:41:15.104075Z"
+  "updated_at": "2027-01-01T05:56:06.585511Z"
 }
